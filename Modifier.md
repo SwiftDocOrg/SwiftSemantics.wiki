@@ -26,7 +26,7 @@ public private(set) var title: String
 
 ## Inheritance
 
-`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
+`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ---
 

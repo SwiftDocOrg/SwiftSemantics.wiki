@@ -14,7 +14,7 @@ initializer parameters and associated values for enumeration cases.
 
 ## Inheritance
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ---
 

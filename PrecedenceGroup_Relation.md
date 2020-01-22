@@ -26,7 +26,7 @@ rather than `9` (`(1 + 2) * 3`).
 
 ## Inheritance
 
-`Hashable`, `Comparable`, `Codable`
+`Hashable`, `Codable`, `Comparable`
 
 ---
 
@@ -86,16 +86,16 @@ public init?(_ node: PrecedenceGroupRelationSyntax)
 
 ## Methods
 
-### <(lhs:rhs:)
-
-```swift
-public static func <(lhs: PrecedenceGroup.Relation, rhs: PrecedenceGroup.Relation) -> Bool
-```
-
-
 ### encode(to:)
 
 ```swift
 public func encode(to encoder: Encoder) throws
+```
+
+
+### <(lhs:rhs:)
+
+```swift
+public static func <(lhs: PrecedenceGroup.Relation, rhs: PrecedenceGroup.Relation) -> Bool
 ```
 

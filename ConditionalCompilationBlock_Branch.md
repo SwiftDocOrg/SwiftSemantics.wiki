@@ -11,7 +11,7 @@ public enum Branch
 
 ## Inheritance
 
-`Hashable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `Codable`
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ---
 
@@ -46,19 +46,19 @@ case else
 
 ## Initializers
 
+### init(from:)
+
+```swift
+public init(from decoder: Decoder) throws
+```
+
+
 ### init(_:)
 
 Creates an instance initialized with the given syntax node.
 
 ```swift
 public init(_ node: IfConfigClauseSyntax)
-```
-
-
-### init(from:)
-
-```swift
-public init(from decoder: Decoder) throws
 ```
 
 
