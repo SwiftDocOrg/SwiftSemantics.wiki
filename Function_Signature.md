@@ -11,7 +11,7 @@ public struct Signature: Hashable, Codable
 
 ## Inheritance
 
-`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
+`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ---
 

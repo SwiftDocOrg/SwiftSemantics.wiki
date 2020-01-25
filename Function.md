@@ -11,7 +11,7 @@ public struct Function: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ---
 

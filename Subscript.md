@@ -11,7 +11,7 @@ public struct Subscript: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ---
 
@@ -30,8 +30,21 @@ public init(_ node: SubscriptDeclSyntax)
 
 ### context
 
+A dot-delimited (`.`) path used to qualify the function name
+within the module scope of the declaration,
+or `nil` if the function isn't nested
+(that is, declared at the top-level scope of a module).
+
 ```swift
 let context: String?
+```
+
+For example,
+given the following declaration of a subscript,
+the `context` is `"A.B"`:
+
+``` swift
+enum A { struct B { subscript(index: Int) -> Int? { ... } } }
 ```
 
 
@@ -62,12 +75,12 @@ let keyword: String
 ```
 
 
-### name
+### indices
 
-The subscript name.
+The subscript indices.
 
 ```swift
-let name: String
+let indices: [Function.Parameter]
 ```
 
 
@@ -108,11 +121,27 @@ subscript<T>(value: T) where T: Hashable {}
 ```
 
 
+### returnType
+
+The return type of the subscript.
+
+```swift
+let returnType: String
+```
+
+
 ### accessors
 
 The subscript getter and/or setter.
 
 ```swift
 let accessors: [Variable.Accessor]
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
