@@ -6,6 +6,8 @@ An operator declaration.
 public struct Operator: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types

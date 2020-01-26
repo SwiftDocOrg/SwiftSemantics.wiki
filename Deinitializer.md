@@ -6,6 +6,8 @@ A class deinitializer declaration.
 public struct Deinitializer: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers

@@ -6,7 +6,9 @@ An import declaration.
 public struct Import: Declaration, Hashable, Codable
 ```
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
+## Inheritance
+
+[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers
 

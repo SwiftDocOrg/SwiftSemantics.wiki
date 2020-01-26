@@ -6,6 +6,8 @@ A protocol declaration.
 public struct Protocol: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers

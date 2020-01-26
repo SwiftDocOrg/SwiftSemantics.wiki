@@ -19,6 +19,8 @@ the Swift subtraction operator (`-`) is *left-associative*,
 such that `5 - 7 - 2` evaluates to `-4` (`(5 - 7) - 2`)
 rather than `0` (`5 - (7 - 2)`).
 
+## Inheritance
+
 `String`, `Hashable`, `Codable`
 
 ## Enumeration Cases

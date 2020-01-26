@@ -21,7 +21,9 @@ the following property declaration has two modifiers:
 public private(set) var title: String
 ```
 
-`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
+## Inheritance
+
+`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers
 

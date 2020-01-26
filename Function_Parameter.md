@@ -9,7 +9,9 @@ public struct Parameter: Hashable, Codable
 This type can also be used to represent
 initializer parameters and associated values for enumeration cases.
 
-`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
+## Inheritance
+
+`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers
 

@@ -18,6 +18,8 @@ func difference<C1: Collection, C2: Collection>(between lhs: C1, and rhs: C2) ->
    where C1.Element: Equatable, C1.Element == C2.Element
 ```
 
+## Inheritance
+
 `Hashable`, `Codable`, `CustomStringConvertible`
 
 ## Nested Types

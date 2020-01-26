@@ -21,6 +21,8 @@ as their corresponding arithmetic operations,
 such that `1 + 2 * 3` evaluates to `7` (`1 + (2 * 3)`)
 rather than `9` (`(1 + 2) * 3`).
 
+## Inheritance
+
 `Hashable`, `Codable`, `Comparable`
 
 ## Nested Types
@@ -61,18 +63,18 @@ case lowerThan
 
 ## Initializers
 
+## init(from:)
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
 ## init?(\_:)
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
 public init?(_ node: PrecedenceGroupRelationSyntax)
-```
-
-## init(from:)
-
-``` swift
-public init(from decoder: Decoder) throws
 ```
 
 ## Methods

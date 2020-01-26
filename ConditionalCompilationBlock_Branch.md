@@ -6,6 +6,8 @@ A conditional compilation block branch.
 public enum Branch
 ```
 
+## Inheritance
+
 `Hashable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `Codable`
 
 ## Enumeration Cases

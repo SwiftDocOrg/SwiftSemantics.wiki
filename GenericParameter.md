@@ -17,7 +17,9 @@ the following structure declaration has two generic parameters:
 struct S<T, U: Equatable>
 ```
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+## Inheritance
+
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 

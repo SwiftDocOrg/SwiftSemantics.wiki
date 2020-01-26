@@ -6,6 +6,8 @@ The kind of operator (prefix, infix, or postfix).
 public enum Kind
 ```
 
+## Inheritance
+
 `String`, `Hashable`, `Codable`
 
 ## Enumeration Cases

@@ -6,6 +6,8 @@ A structure declaration.
 public struct Structure: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers

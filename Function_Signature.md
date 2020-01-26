@@ -6,7 +6,9 @@ A function signature.
 public struct Signature: Hashable, Codable
 ```
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+## Inheritance
+
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 

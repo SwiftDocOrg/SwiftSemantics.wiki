@@ -15,6 +15,8 @@ the following attribute declaration has three arguments:
 @available(*, unavailable, message: "🚫")
 ```
 
+## Inheritance
+
 `Hashable`, `Codable`, `CustomStringConvertible`
 
 ## Properties

@@ -6,6 +6,8 @@ A type alias declaration.
 public struct Typealias: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers

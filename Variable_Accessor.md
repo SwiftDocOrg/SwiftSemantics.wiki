@@ -6,6 +6,8 @@ A computed variable or computed property accessor.
 public struct Accessor: Hashable, Codable
 ```
 
+## Inheritance
+
 `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types

@@ -6,7 +6,9 @@ An extension declaration.
 public struct Extension: Declaration, Hashable, Codable
 ```
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
+## Inheritance
+
+[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers
 

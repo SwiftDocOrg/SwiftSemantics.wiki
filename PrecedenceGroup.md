@@ -6,6 +6,8 @@ An operator precedence group declaration.
 public struct PrecedenceGroup: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types

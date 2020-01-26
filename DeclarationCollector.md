@@ -23,6 +23,8 @@ tree.walk(&collector)
 collector.enumerations.first?.name // "E"
 ```
 
+## Inheritance
+
 `SyntaxVisitor`
 
 ## Initializers

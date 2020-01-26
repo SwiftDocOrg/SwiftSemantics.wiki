@@ -6,6 +6,8 @@ A conditional compilation block declaration.
 public struct ConditionalCompilationBlock: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types

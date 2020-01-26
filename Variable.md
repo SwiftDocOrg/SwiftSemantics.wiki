@@ -6,6 +6,8 @@ A declaration for a property or a top-level variable or constant.
 public struct Variable: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Nested Types

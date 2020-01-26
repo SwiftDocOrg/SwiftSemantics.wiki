@@ -6,6 +6,8 @@ The kind of accessor (`get` or `set`).
 public enum Kind
 ```
 
+## Inheritance
+
 `String`, `Hashable`, `Codable`
 
 ## Enumeration Cases

@@ -11,7 +11,9 @@ For example,
 the `@discardableResult` attribute indicates that
 a function may be called without using the result.
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+## Inheritance
+
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Nested Types
 

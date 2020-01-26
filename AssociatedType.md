@@ -6,6 +6,8 @@ An associated type declaration.
 public struct AssociatedType: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers

@@ -13,6 +13,8 @@ has a single generic requirement
 that the type identified by `"T"`
 conforms to the type identified by `"Equatable"`.
 
+## Inheritance
+
 `String`, `Hashable`, `Codable`
 
 ## Enumeration Cases

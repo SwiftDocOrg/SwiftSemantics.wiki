@@ -6,6 +6,8 @@ An enumeration case.
 public struct Case: Declaration, Hashable, Codable
 ```
 
+## Inheritance
+
 [`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`
 
 ## Initializers
