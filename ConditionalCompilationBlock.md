@@ -2,46 +2,36 @@
 
 A conditional compilation block declaration.
 
-```swift
+``` swift
 public struct ConditionalCompilationBlock: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Nested Types
 
-- [`ConditionalCompilationBlock.Branch`](ConditionalCompilationBlock_Branch)
-
----
+  - [ConditionalCompilationBlock.Branch](ConditionalCompilationBlock_Branch)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: IfConfigDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
 A dot-delimited (`.`) path describing the enclosing scope
 of the conditional compilation block declaration,
 or `nil` if the conditional compilation block isn't nested
 (that is, declared at the top-level scope of a module).
 
-```swift
+``` swift
 let context: String?
 ```
 
@@ -59,12 +49,11 @@ enum A {
 }
 ```
 
-
-### branches
+## branches
 
 The conditional compilation block branches.
 
-```swift
+``` swift
 let branches: [Branch]
 ```
 
@@ -81,4 +70,3 @@ enum B {}
 
 The first branch has the keyword `#if` and condition `"true"`.
 The second branch has the keyword `#else` and no condition.
-

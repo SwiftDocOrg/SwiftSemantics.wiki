@@ -2,40 +2,32 @@
 
 A class declaration.
 
-```swift
+``` swift
 public struct Class: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: ClassDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
 A dot-delimited (`.`) path used to qualify the class name
 within the module scope of the declaration,
 or `nil` if the class isn't nested
 (that is, declared at the top-level scope of a module).
 
-```swift
+``` swift
 let context: String?
 ```
 
@@ -47,48 +39,43 @@ the `context` is `"A.B"`:
 class A { class B { class C {} }
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"class"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The class name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### inheritance
+## inheritance
 
 A list of inherited type names.
 
-```swift
+``` swift
 let inheritance: [String]
 ```
 
@@ -107,12 +94,11 @@ class B: A {}
 class C: B, P {}
 ```
 
-
-### genericParameters
+## genericParameters
 
 The generic parameters for the declaration.
 
-```swift
+``` swift
 let genericParameters: [GenericParameter]
 ```
 
@@ -125,12 +111,11 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 class C<T: Equatable> {}
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -144,10 +129,8 @@ conforms to the type identified as `"Hahable"`:
 class C<T> where T: Hashable {}
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

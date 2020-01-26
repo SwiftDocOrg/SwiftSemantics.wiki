@@ -2,73 +2,61 @@
 
 A protocol declaration.
 
-```swift
+``` swift
 public struct Protocol: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
-
----
+[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: ProtocolDeclSyntax)
 ```
 
-
 ## Properties
 
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"protocol"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The protocol name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### inheritance
+## inheritance
 
 A list of adopted protocols.
 
-```swift
+``` swift
 let inheritance: [String]
 ```
 
@@ -81,10 +69,8 @@ protocol Q {}
 protocol P: Q {}
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

@@ -4,7 +4,7 @@ The associativity of an operator,
 which determines how operators of the same precedence
 are grouped in the absence of parentheses.
 
-```swift
+``` swift
 public enum Associativity
 ```
 
@@ -19,42 +19,32 @@ the Swift subtraction operator (`-`) is *left-associative*,
 such that `5 - 7 - 2` evaluates to `-4` (`(5 - 7) - 2`)
 rather than `0` (`5 - (7 - 2)`).
 
-
----
-
-## Inheritance
-
 `String`, `Hashable`, `Codable`
 
----
+## Enumeration Cases
 
-## Cases
-
-### left
+## left
 
 Left-associative (operations are grouped from the left).
 
-```swift
+``` swift
 case left
 ```
 
-
-### right
+## right
 
 Right-associative (operations are grouped from the right).
 
-```swift
+``` swift
 case right
 ```
 
-
 ## Initializers
 
-### init?(_:)
+## init?(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init?(_ node: PrecedenceGroupAssociativitySyntax)
 ```
-

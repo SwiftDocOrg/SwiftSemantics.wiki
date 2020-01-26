@@ -2,38 +2,30 @@
 
 An associated type declaration.
 
-```swift
+``` swift
 public struct AssociatedType: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: AssociatedtypeDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
 A dot-delimited (`.`) path used to qualify the associated type name
 within the module scope of the declaration.
 
-```swift
+``` swift
 let context: String?
 ```
 
@@ -45,39 +37,34 @@ the `context` is `"P"`:
 protocol P { associatedtype T }
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"associatedtype"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The associated type name.
 
-```swift
+``` swift
 let name: String
 ```
-

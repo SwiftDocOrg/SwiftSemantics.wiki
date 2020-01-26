@@ -2,46 +2,36 @@
 
 An enumeration declaration.
 
-```swift
+``` swift
 public struct Enumeration: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
-
----
+[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types
 
-- [`Enumeration.Case`](Enumeration_Case)
-
----
+  - [Enumeration.Case](Enumeration_Case)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: EnumDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
 A dot-delimited (`.`) path used to qualify the enumeration name
 within the module scope of the declaration,
 or `nil` if the enumeration isn't nested
 (that is, declared at the top-level scope of a module).
 
-```swift
+``` swift
 let context: String?
 ```
 
@@ -53,48 +43,43 @@ the `context` is `"A.B"`:
 enum A { enum B { enum C {} }
 ```
 
-
-### attributes
+## attributes
 
 The enumeration declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The enumeration declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The enumeration declaration keyword (`enum`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The name of the enumeration.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### inheritance
+## inheritance
 
 A list of inherited type names.
 
-```swift
+``` swift
 let inheritance: [String]
 ```
 
@@ -111,12 +96,11 @@ protocol P {}
 enum E: Int, P {}
 ```
 
-
-### genericParameters
+## genericParameters
 
 The generic parameters for the declaration.
 
-```swift
+``` swift
 let genericParameters: [GenericParameter]
 ```
 
@@ -129,12 +113,11 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 enum E<T: Equatable> {}
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -148,10 +131,8 @@ conforms to the type identified as `"Hahable"`:
 enum E<T> where T: Hashable {}
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

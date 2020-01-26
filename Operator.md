@@ -2,86 +2,70 @@
 
 An operator declaration.
 
-```swift
+``` swift
 public struct Operator: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Nested Types
 
-- [`Operator.Kind`](Operator_Kind)
-
----
+  - [Operator.Kind](Operator_Kind)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: OperatorDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
-```swift
+``` swift
 let context: String?
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"operator"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The operator name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### kind
+## kind
 
 The kind of operator (prefix, infix, or postfix).
 
-```swift
+``` swift
 var kind: Kind
 ```
-

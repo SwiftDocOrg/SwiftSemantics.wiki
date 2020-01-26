@@ -2,7 +2,7 @@
 
 A declaration attribute.
 
-```swift
+``` swift
 public struct Attribute: Hashable, Codable
 ```
 
@@ -11,39 +11,29 @@ For example,
 the `@discardableResult` attribute indicates that
 a function may be called without using the result.
 
-
----
-
-## Inheritance
-
-`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
-
----
+`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types
 
-- [`Attribute.Argument`](Attribute_Argument)
-
----
+  - [Attribute.Argument](Attribute_Argument)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: AttributeSyntax)
 ```
 
-
 ## Properties
 
-### name
+## name
 
 The attribute name.
 
-```swift
+``` swift
 let name: String
 ```
 
@@ -56,19 +46,16 @@ the name of the attribute in the following declaration is `"available"`:
 @available(macOS 10.15, iOS 13, *)
 ```
 
-
-### arguments
+## arguments
 
 The attribute's arguments, if any.
 
-```swift
+``` swift
 let arguments: [Argument]
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

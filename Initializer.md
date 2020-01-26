@@ -2,80 +2,67 @@
 
 An initializer declaration.
 
-```swift
+``` swift
 public struct Initializer: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
+[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: InitializerDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
-```swift
+``` swift
 let context: String?
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"associatedtype"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### optional
+## optional
 
 Whether the initializer is optional.
 
-```swift
+``` swift
 let optional: Bool
 ```
 
-
-### genericParameters
+## genericParameters
 
 The generic parameters for the declaration.
 
-```swift
+``` swift
 let genericParameters: [GenericParameter]
 ```
 
@@ -88,30 +75,27 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 init<T: Equatable>(value: T) {}
 ```
 
-
-### parameters
+## parameters
 
 The initializer inputs.
 
-```swift
+``` swift
 let parameters: [Function.Parameter]
 ```
 
-
-### throwsOrRethrowsKeyword
+## throwsOrRethrowsKeyword
 
 The `throws` or `rethrows` keyword, if any.
 
-```swift
+``` swift
 let throwsOrRethrowsKeyword: String?
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -125,10 +109,8 @@ conforms to the type identified as `"Hahable"`:
 init<T>(value: T) where T: Hashable {}
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

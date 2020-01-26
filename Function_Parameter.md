@@ -2,49 +2,40 @@
 
 A function parameter.
 
-```swift
+``` swift
 public struct Parameter: Hashable, Codable
 ```
 
 This type can also be used to represent
 initializer parameters and associated values for enumeration cases.
 
-
----
-
-## Inheritance
-
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: FunctionParameterSyntax)
 ```
 
-
 ## Properties
 
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### firstName
+## firstName
 
 The first, external name of the parameter.
 
-```swift
+``` swift
 let firstName: String?
 ```
 
@@ -57,12 +48,11 @@ and the second parameter has a `firstName` equal to `"by"`:
 func increment(_ number: Int, by amount: Int = 1)
 ```
 
-
-### secondName
+## secondName
 
 The second, internal name of the parameter.
 
-```swift
+``` swift
 let secondName: String?
 ```
 
@@ -75,12 +65,11 @@ and the second parameter has a `secondName` equal to `"amount"`:
 func increment(_ number: Int, by amount: Int = 1)
 ```
 
-
-### type
+## type
 
 The type identified by the parameter.
 
-```swift
+``` swift
 let type: String?
 ```
 
@@ -93,12 +82,11 @@ and the second parameter has a `type` equal to `"String"`:
 func greet(_ person: Person, with phrases: String...)
 ```
 
-
-### variadic
+## variadic
 
 Whether the parameter accepts a variadic argument.
 
-```swift
+``` swift
 let variadic: Bool
 ```
 
@@ -110,12 +98,11 @@ the second parameter is variadic:
 func greet(_ person: Person, with phrases: String...)
 ```
 
-
-### defaultArgument
+## defaultArgument
 
 The default argument of the parameter.
 
-```swift
+``` swift
 let defaultArgument: String?
 ```
 
@@ -127,10 +114,8 @@ the second parameter has a default argument equal to `"1"`.
 func increment(_ number: Int, by amount: Int = 1)
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

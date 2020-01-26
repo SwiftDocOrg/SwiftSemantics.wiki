@@ -2,7 +2,7 @@
 
 An attribute argument.
 
-```swift
+``` swift
 public struct Argument: Hashable, Codable
 ```
 
@@ -15,38 +15,28 @@ the following attribute declaration has three arguments:
 @available(*, unavailable, message: "🚫")
 ```
 
-
----
-
-## Inheritance
-
 `Hashable`, `Codable`, `CustomStringConvertible`
-
----
 
 ## Properties
 
-### name
+## name
 
 The argument name, if any.
 
-```swift
+``` swift
 let name: String?
 ```
 
-
-### value
+## value
 
 The argument value.
 
-```swift
+``` swift
 let value: String
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

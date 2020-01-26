@@ -2,80 +2,67 @@
 
 A structure declaration.
 
-```swift
+``` swift
 public struct Structure: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: StructDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
-```swift
+``` swift
 let context: String?
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"struct"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The structure name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### inheritance
+## inheritance
 
 A list of adopted protocols.
 
-```swift
+``` swift
 let inheritance: [String]
 ```
 
@@ -89,12 +76,11 @@ protocol Q {}
 struct S {}
 ```
 
-
-### genericParameters
+## genericParameters
 
 The generic parameters for the declaration.
 
-```swift
+``` swift
 let genericParameters: [GenericParameter]
 ```
 
@@ -107,12 +93,11 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 struct S<T: Equatable> {}
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -126,10 +111,8 @@ conforms to the type identified as `"Hahable"`:
 struct S<T> where T: Hashable {}
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

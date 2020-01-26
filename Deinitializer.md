@@ -2,62 +2,50 @@
 
 A class deinitializer declaration.
 
-```swift
+``` swift
 public struct Deinitializer: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: DeinitializerDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
-```swift
+``` swift
 let context: String?
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"deinit"`).
 
-```swift
+``` swift
 let keyword: String
 ```
-

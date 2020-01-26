@@ -2,7 +2,7 @@
 
 A Swift syntax visitor that collects declarations.
 
-```swift
+``` swift
 open class DeclarationCollector
 ```
 
@@ -23,332 +23,290 @@ tree.walk(&collector)
 collector.enumerations.first?.name // "E"
 ```
 
-
----
-
-## Inheritance
-
 `SyntaxVisitor`
-
----
 
 ## Initializers
 
-### init()
+## init()
 
 Creates a new declaration collector.
 
-```swift
+``` swift
 public init()
 ```
 
-
 ## Properties
 
-### associatedTypes
+## associatedTypes
 
 The collected associated type declarations.
 
-```swift
+``` swift
 var associatedTypes: [AssociatedType] = []
 ```
 
-
-### classes
+## classes
 
 The collected class declarations.
 
-```swift
+``` swift
 var classes: [Class] = []
 ```
 
-
-### conditionalCompilationBlocks
+## conditionalCompilationBlocks
 
 The collected conditional compilation block declarations.
 
-```swift
+``` swift
 var conditionalCompilationBlocks: [ConditionalCompilationBlock] = []
 ```
 
-
-### deinitializers
+## deinitializers
 
 The collected deinitializer declarations.
 
-```swift
+``` swift
 var deinitializers: [Deinitializer] = []
 ```
 
-
-### enumerations
+## enumerations
 
 The collected enumeration declarations.
 
-```swift
+``` swift
 var enumerations: [Enumeration] = []
 ```
 
-
-### enumerationCases
+## enumerationCases
 
 The collected enumeration case declarations.
 
-```swift
+``` swift
 var enumerationCases: [Enumeration.Case] = []
 ```
 
-
-### extensions
+## extensions
 
 The collected extension declarations.
 
-```swift
+``` swift
 var extensions: [Extension] = []
 ```
 
-
-### functions
+## functions
 
 The collected function declarations.
 
-```swift
+``` swift
 var functions: [Function] = []
 ```
 
-
-### imports
+## imports
 
 The collected import declarations.
 
-```swift
+``` swift
 var imports: [Import] = []
 ```
 
-
-### initializers
+## initializers
 
 The collected initializer declarations.
 
-```swift
+``` swift
 var initializers: [Initializer] = []
 ```
 
-
-### operators
+## operators
 
 The collected operator declarations.
 
-```swift
+``` swift
 var operators: [Operator] = []
 ```
 
-
-### precedenceGroups
+## precedenceGroups
 
 The collected precedence group declarations.
 
-```swift
+``` swift
 var precedenceGroups: [PrecedenceGroup] = []
 ```
 
-
-### protocols
+## protocols
 
 The collected protocol declarations.
 
-```swift
+``` swift
 var protocols: [Protocol] = []
 ```
 
-
-### structures
+## structures
 
 The collected structure declarations.
 
-```swift
+``` swift
 var structures: [Structure] = []
 ```
 
-
-### subscripts
+## subscripts
 
 The collected subscript declarations.
 
-```swift
+``` swift
 var subscripts: [Subscript] = []
 ```
 
-
-### typealiases
+## typealiases
 
 The collected type alias declarations.
 
-```swift
+``` swift
 var typealiases: [Typealias] = []
 ```
 
-
-### variables
+## variables
 
 The collected variable declarations.
 
-```swift
+``` swift
 var variables: [Variable] = []
 ```
 
-
 ## Methods
 
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `AssociatedtypeDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: AssociatedtypeDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `ClassDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: ClassDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `DeinitializerDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: DeinitializerDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `EnumDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: EnumDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `EnumCaseDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: EnumCaseDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `ExtensionDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: ExtensionDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `FunctionDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: FunctionDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `IfConfigDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: IfConfigDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `ImportDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: ImportDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `InitializerDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: InitializerDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting an `OperatorDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: OperatorDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `PrecedenceGroupDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: PrecedenceGroupDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `ProtocolDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: ProtocolDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `SubscriptDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: SubscriptDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `StructDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: StructDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `TypealiasDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: TypealiasDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
-
-### visit(_:)
+## visit(\_:)
 
 Called when visiting a `VariableDeclSyntax` node
 
-```swift
+``` swift
 public func visit(_ node: VariableDeclSyntax) -> SyntaxVisitorContinueKind
 ```
-

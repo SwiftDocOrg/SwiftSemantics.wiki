@@ -2,96 +2,93 @@
 
 A function declaration.
 
-```swift
+``` swift
 public struct Function: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
-
----
+[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Nested Types
 
-- [`Function.Signature`](Function_Signature)
-- [`Function.Parameter`](Function_Parameter)
-
----
+  - [Function.Signature](Function_Signature)
+  - [Function.Parameter](Function_Parameter)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: FunctionDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
-```swift
+A dot-delimited (`.`) path used to qualify the function name
+within the module scope of the declaration,
+or `nil` if the function isn't nested
+(that is, declared at the top-level scope of a module).
+
+``` swift
 let context: String?
 ```
 
+For example,
+given the following declaration of a function `greet`,
+the `context` is `"A.B"`:
 
-### attributes
+``` swift
+enum A { enum B { static func greet() {} }
+```
+
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"func"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### identifier
+## identifier
 
 The function identifier.
 
-```swift
+``` swift
 let identifier: String
 ```
 
-
-### signature
+## signature
 
 The function signature.
 
-```swift
+``` swift
 let signature: Signature
 ```
 
-
-### genericParameters
+## genericParameters
 
 The generic parameters for the declaration.
 
-```swift
+``` swift
 let genericParameters: [GenericParameter]
 ```
 
@@ -104,12 +101,11 @@ whose `identifier` is `"T"` and `type` is `"Equatable"`:
 func f<T: Equatable>(value: T) {}
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -123,19 +119,16 @@ conforms to the type identified as `"Hahable"`:
 func f<T>(value: T) where T: Hashable {}
 ```
 
-
-### isOperator
+## isOperator
 
 Whether the function is an operator.
 
-```swift
+``` swift
 var isOperator: Bool
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

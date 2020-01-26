@@ -2,73 +2,61 @@
 
 An extension declaration.
 
-```swift
+``` swift
 public struct Extension: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: ExtensionDeclSyntax)
 ```
 
-
 ## Properties
 
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"extension"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### extendedType
+## extendedType
 
 The name of the type extended by the extension.
 
-```swift
+``` swift
 let extendedType: String
 ```
 
-
-### inheritance
+## inheritance
 
 A list of protocol names inherited by the extended type.
 
-```swift
+``` swift
 let inheritance: [String]
 ```
 
@@ -83,12 +71,11 @@ protocol Q {}
 extension S: P, Q {}
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -103,10 +90,8 @@ struct S<T> {}
 extension S where T: Hashable {}
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

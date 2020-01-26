@@ -2,44 +2,34 @@
 
 The kind of operator (prefix, infix, or postfix).
 
-```swift
+``` swift
 public enum Kind
 ```
 
-
----
-
-## Inheritance
-
 `String`, `Hashable`, `Codable`
 
----
+## Enumeration Cases
 
-## Cases
-
-### prefix
+## prefix
 
 A unary operator that comes before its operand.
 
-```swift
+``` swift
 case prefix
 ```
 
-
-### infix
+## infix
 
 An binary operator that comes between its operands.
 
-```swift
+``` swift
 case infix
 ```
 
-
-### postfix
+## postfix
 
 A unary operator that comes after its operand.
 
-```swift
+``` swift
 case postfix
 ```
-

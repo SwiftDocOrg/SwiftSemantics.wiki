@@ -2,7 +2,7 @@
 
 A generic parameter.
 
-```swift
+``` swift
 public struct GenericParameter: Hashable, Codable
 ```
 
@@ -17,58 +17,46 @@ the following structure declaration has two generic parameters:
 struct S<T, U: Equatable>
 ```
 
-
----
-
-## Inheritance
-
 `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: GenericParameterSyntax)
 ```
 
-
 ## Properties
 
-### attributes
+## attributes
 
 The generic parameter attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### name
+## name
 
 The generic parameter name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### type
+## type
 
 The generic parameter type, if any.
 
-```swift
+``` swift
 let type: String?
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

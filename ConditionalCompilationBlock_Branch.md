@@ -2,94 +2,79 @@
 
 A conditional compilation block branch.
 
-```swift
+``` swift
 public enum Branch
 ```
 
-
----
-
-## Inheritance
-
 `Hashable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `Codable`
 
----
+## Enumeration Cases
 
-## Cases
-
-### if
+## if
 
 An `#if` branch.
 
-```swift
+``` swift
 case if(: String)
 ```
 
-
-### elseif
+## elseif
 
 An `#elseif` branch.
 
-```swift
+``` swift
 case elseif(: String)
 ```
 
-
-### else
+## else
 
 An `#else` branch.
 
-```swift
+``` swift
 case else
 ```
 
-
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: IfConfigClauseSyntax)
 ```
 
+## init(from:)
 
-### init(from:)
-
-```swift
+``` swift
 public init(from decoder: Decoder) throws
 ```
 
-
 ## Properties
 
-### keyword
+## keyword
 
 The branch keyword, either `"#if"`, `"#elseif"`, or `"#else"`.
 
-```swift
+``` swift
 var keyword: String
 ```
 
-
-### condition
+## condition
 
 The branch condition, if any.
 
-```swift
+``` swift
 var condition: String?
 ```
 
 This value is present when `keyword` is equal to `"#if"` or `#elseif`
 and `nil` when `keyword` is  equal to `"#else"`.
 
-
 ## Methods
 
-### encode(to:)
+## encode(to:)
 
-```swift
+``` swift
 public func encode(to encoder: Encoder) throws
 ```
-

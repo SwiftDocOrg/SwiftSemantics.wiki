@@ -2,76 +2,62 @@
 
 An import declaration.
 
-```swift
+``` swift
 public struct Import: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
+[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: ImportDeclSyntax)
 ```
 
-
 ## Properties
 
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The import keyword (`"import"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
+## kind
 
-### kind
-
-```swift
+``` swift
 let kind: String?
 ```
 
+## pathComponents
 
-### pathComponents
-
-```swift
+``` swift
 let pathComponents: [String]
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

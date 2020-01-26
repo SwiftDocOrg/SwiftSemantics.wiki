@@ -2,35 +2,26 @@
 
 The kind of accessor (`get` or `set`).
 
-```swift
+``` swift
 public enum Kind
 ```
 
-
----
-
-## Inheritance
-
 `String`, `Hashable`, `Codable`
 
----
+## Enumeration Cases
 
-## Cases
-
-### get
+## get
 
 A getter that returns a value.
 
-```swift
+``` swift
 case get
 ```
 
-
-### set
+## set
 
 A setter that sets a value.
 
-```swift
+``` swift
 case set
 ```
-

@@ -2,40 +2,32 @@
 
 A subscript declaration.
 
-```swift
+``` swift
 public struct Subscript: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
+[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: SubscriptDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
 A dot-delimited (`.`) path used to qualify the function name
 within the module scope of the declaration,
 or `nil` if the function isn't nested
 (that is, declared at the top-level scope of a module).
 
-```swift
+``` swift
 let context: String?
 ```
 
@@ -47,48 +39,43 @@ the `context` is `"A.B"`:
 enum A { struct B { subscript(index: Int) -> Int? { ... } } }
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"subscript"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### indices
+## indices
 
 The subscript indices.
 
-```swift
+``` swift
 let indices: [Function.Parameter]
 ```
 
-
-### genericParameters
+## genericParameters
 
 The generic parameters for the declaration.
 
-```swift
+``` swift
 let genericParameters: [GenericParameter]
 ```
 
@@ -101,12 +88,11 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 subscript<T: Equatable>(value: T) {}
 ```
 
-
-### genericRequirements
+## genericRequirements
 
 The generic parameter requirements for the declaration.
 
-```swift
+``` swift
 let genericRequirements: [GenericRequirement]
 ```
 
@@ -120,28 +106,24 @@ conforms to the type identified as `"Hahable"`:
 subscript<T>(value: T) where T: Hashable {}
 ```
 
-
-### returnType
+## returnType
 
 The return type of the subscript.
 
-```swift
+``` swift
 let returnType: String
 ```
 
-
-### accessors
+## accessors
 
 The subscript getter and/or setter.
 
-```swift
+``` swift
 let accessors: [Variable.Accessor]
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

@@ -2,40 +2,32 @@
 
 An enumeration case.
 
-```swift
+``` swift
 public struct Case: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`
-
----
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 @available(swift, introduced: 0.0.1, deprecated: 0.0.1, message: "Use Enumeration.Case.cases(from:) instead") public init(_ node: EnumCaseDeclSyntax)
 ```
 
-
 ## Properties
 
-### context
+## context
 
 A dot-delimited (`.`) path used to qualify the enumeration case name
 within the module scope of the declaration,
 or `nil` if the containing enumeration isn't nested
 (that is, declared at the top-level scope of a module).
 
-```swift
+``` swift
 let context: String?
 ```
 
@@ -47,75 +39,66 @@ the `context` is `"A.B"`:
 enum A { enum B { enum C { case c } }
 ```
 
-
-### attributes
+## attributes
 
 The declaration attributes.
 
-```swift
+``` swift
 let attributes: [Attribute]
 ```
 
-
-### modifiers
+## modifiers
 
 The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
-
-### keyword
+## keyword
 
 The declaration keyword (`"case"`).
 
-```swift
+``` swift
 let keyword: String
 ```
 
-
-### name
+## name
 
 The enumeration case name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### associatedValue
+## associatedValue
 
 The associated values of the enumeration case, if any.
 
-```swift
+``` swift
 let associatedValue: [Function.Parameter]?
 ```
 
-
-### rawValue
+## rawValue
 
 The raw value of the enumeration case, if any.
 
-```swift
+``` swift
 let rawValue: String?
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
 
-
 ## Methods
 
-### cases(from:)
+## cases(from:)
 
 Creates and returns enumeration cases from an enumeration case declaration.
 
-```swift
+``` swift
 public static func cases(from node: EnumCaseDeclSyntax) -> [Enumeration.Case]
 ```
-

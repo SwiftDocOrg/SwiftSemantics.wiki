@@ -2,72 +2,66 @@
 
 An operator precedence group declaration.
 
-```swift
+``` swift
 public struct PrecedenceGroup: Declaration, Hashable, Codable
 ```
 
-
----
-
-## Inheritance
-
 [`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
 
 ## Nested Types
 
-- [`PrecedenceGroup.Associativity`](PrecedenceGroup_Associativity)
-- [`PrecedenceGroup.Relation`](PrecedenceGroup_Relation)
-
----
+  - [PrecedenceGroup.Associativity](PrecedenceGroup_Associativity)
+  - [PrecedenceGroup.Relation](PrecedenceGroup_Relation)
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: PrecedenceGroupDeclSyntax)
 ```
 
-
 ## Properties
 
-### attributes
+## attributes
 
-```swift
+The declaration attributes.
+
+``` swift
 let attributes: [Attribute]
 ```
 
+## modifiers
 
-### modifiers
+The declaration modifiers.
 
-```swift
+``` swift
 let modifiers: [Modifier]
 ```
 
+## keyword
 
-### keyword
+The declaration keyword (`"precedencegroup"`)
 
-```swift
+``` swift
 let keyword: String
 ```
 
+## name
 
-### name
+The precedence group name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### assignment
+## assignment
 
 Whether operators in the precedence group are folded into optional chains.
 
-```swift
+``` swift
 let assignment: Bool?
 ```
 
@@ -78,21 +72,18 @@ has the effect of `entry?(.count += 1)`;
 otherwise, the same expression is interpreted as `(entry?.count) += 1`
 and fails to type-check.
 
-
-### associativity
+## associativity
 
 The associativity of operators in the precedence group.
 
-```swift
+``` swift
 let associativity: Associativity?
 ```
 
-
-### relations
+## relations
 
 The relation of operators to operators in other precedence groups.
 
-```swift
+``` swift
 let relations: [Relation]
 ```
-

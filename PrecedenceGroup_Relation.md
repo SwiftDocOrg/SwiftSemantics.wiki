@@ -5,7 +5,7 @@ which determines the order in which
 operators of different precedence groups are evaluated
 in absence of parentheses.
 
-```swift
+``` swift
 public enum Relation
 ```
 
@@ -21,81 +21,70 @@ as their corresponding arithmetic operations,
 such that `1 + 2 * 3` evaluates to `7` (`1 + (2 * 3)`)
 rather than `9` (`(1 + 2) * 3`).
 
-
----
-
-## Inheritance
-
 `Hashable`, `Codable`, `Comparable`
 
----
+## Nested Types
 
-## Cases
+  - PrecedenceGroup.Relation.CodingKeys
 
-### higherThan
+## Enumeration Cases
+
+## higherThan
 
 The precedence group has *higher* precedence than
 the associated group names.
 
-```swift
+``` swift
 case higherThan(: [String])
 ```
 
-
-### lowerThan
+## lowerThan
 
 The precedence group has *lower* precedence than
 the associated group names.
 
-```swift
+``` swift
 case lowerThan(: [String])
 ```
 
+## higherThan
 
-### higherThan
-
-```swift
+``` swift
 case higherThan
 ```
 
+## lowerThan
 
-### lowerThan
-
-```swift
+``` swift
 case lowerThan
 ```
 
-
 ## Initializers
 
-### init(from:)
-
-```swift
-public init(from decoder: Decoder) throws
-```
-
-
-### init?(_:)
+## init?(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init?(_ node: PrecedenceGroupRelationSyntax)
 ```
 
+## init(from:)
+
+``` swift
+public init(from decoder: Decoder) throws
+```
 
 ## Methods
 
-### encode(to:)
+## encode(to:)
 
-```swift
+``` swift
 public func encode(to encoder: Encoder) throws
 ```
 
+## \<(lhs:rhs:)
 
-### <(lhs:rhs:)
-
-```swift
+``` swift
 public static func <(lhs: PrecedenceGroup.Relation, rhs: PrecedenceGroup.Relation) -> Bool
 ```
-

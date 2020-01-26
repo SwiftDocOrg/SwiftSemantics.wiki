@@ -2,7 +2,7 @@
 
 A declaration modifier.
 
-```swift
+``` swift
 public struct Modifier: Hashable, Codable
 ```
 
@@ -21,49 +21,38 @@ the following property declaration has two modifiers:
 public private(set) var title: String
 ```
 
-
----
-
-## Inheritance
-
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
-
----
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `CustomStringConvertible`
 
 ## Initializers
 
-### init(_:)
+## init(\_:)
 
 Creates an instance initialized with the given syntax node.
 
-```swift
+``` swift
 public init(_ node: DeclModifierSyntax)
 ```
 
-
 ## Properties
 
-### name
+## name
 
 The declaration modifier name.
 
-```swift
+``` swift
 let name: String
 ```
 
-
-### detail
+## detail
 
 The modifier detail, if any.
 
-```swift
+``` swift
 let detail: String?
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
-

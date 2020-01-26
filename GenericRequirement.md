@@ -2,7 +2,7 @@
 
 A generic requirement.
 
-```swift
+``` swift
 public struct GenericRequirement: Hashable, Codable
 ```
 
@@ -18,70 +18,57 @@ func difference<C1: Collection, C2: Collection>(between lhs: C1, and rhs: C2) ->
    where C1.Element: Equatable, C1.Element == C2.Element
 ```
 
-
----
-
-## Inheritance
-
 `Hashable`, `Codable`, `CustomStringConvertible`
-
----
 
 ## Nested Types
 
-- [`GenericRequirement.Relation`](GenericRequirement_Relation)
-
----
+  - [GenericRequirement.Relation](GenericRequirement_Relation)
 
 ## Properties
 
-### relation
+## relation
 
 The relation between the two identified types.
 
-```swift
+``` swift
 let relation: Relation
 ```
 
-
-### leftTypeIdentifier
+## leftTypeIdentifier
 
 The identifier for the left-hand side type.
 
-```swift
+``` swift
 let leftTypeIdentifier: String
 ```
 
-
-### rightTypeIdentifier
+## rightTypeIdentifier
 
 The identifier for the right-hand side type.
 
-```swift
+``` swift
 let rightTypeIdentifier: String
 ```
 
+## description
 
-### description
-
-```swift
+``` swift
 var description: String
 ```
 
-
 ## Methods
 
-### genericRequirements(from:)
+## genericRequirements(from:)
 
 Creates and returns generic requirements initialized from a
 generic requirement list syntax node.
 
-```swift
+``` swift
 public static func genericRequirements(from node: GenericRequirementListSyntax?) -> [GenericRequirement]
 ```
 
   - Parameter from: The generic requirement list syntax node, or `nil`.
 
 ### Returns
-An array of generic requirements, or `nil` if the node is `nil`.
 
+An array of generic requirements, or `nil` if the node is `nil`.
