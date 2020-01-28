@@ -8,7 +8,7 @@ public enum Branch
 
 ## Inheritance
 
-`Hashable`, [`ExpressibleBySyntax`](ExpressibleBySyntax), `Codable`
+`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
 
 ## Enumeration Cases
 

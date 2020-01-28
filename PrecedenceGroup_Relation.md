@@ -79,14 +79,14 @@ public init?(_ node: PrecedenceGroupRelationSyntax)
 
 ## Methods
 
-## encode(to:)
-
-``` swift
-public func encode(to encoder: Encoder) throws
-```
-
 ## \<(lhs:rhs:)
 
 ``` swift
 public static func <(lhs: PrecedenceGroup.Relation, rhs: PrecedenceGroup.Relation) -> Bool
+```
+
+## encode(to:)
+
+``` swift
+public func encode(to encoder: Encoder) throws
 ```
