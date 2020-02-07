@@ -17,16 +17,30 @@ the following attribute declaration has three arguments:
 
 ## Inheritance
 
-`Hashable`, `Codable`, `CustomStringConvertible`
+`Codable`, `Hashable`
+
+## Initializers
+
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init(_ node: AttributeSyntax)
+```
 
 ## Properties
 
-## name
-
-The argument name, if any.
+## description
 
 ``` swift
-let name: String?
+var description: String
+```
+
+## description
+
+``` swift
+var description: String
 ```
 
 ## value
@@ -37,8 +51,18 @@ The argument value.
 let value: String
 ```
 
-## description
+## name
+
+The argument name, if any.
 
 ``` swift
-var description: String
+let name: String?
+```
+
+## Methods
+
+## arguments(from:)
+
+``` swift
+static func arguments(from node: SwiftSyntax.Syntax?) -> [Argument]
 ```

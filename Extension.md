@@ -8,7 +8,7 @@ public struct Extension: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -21,6 +21,14 @@ public init(_ node: ExtensionDeclSyntax)
 ```
 
 ## Properties
+
+## keyword
+
+The declaration keyword (`"extension"`).
+
+``` swift
+let keyword: String
+```
 
 ## attributes
 
@@ -38,12 +46,29 @@ The declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## keyword
+## genericRequirements
 
-The declaration keyword (`"extension"`).
+The generic parameter requirements for the declaration.
 
 ``` swift
-let keyword: String
+let genericRequirements: [GenericRequirement]
+```
+
+For example,
+the following conditional extension on structure S
+has a single requirement
+that its generic parameter identified as `"T"`
+conforms to the type identified as `"Hahable"`:
+
+``` swift
+struct S<T> {}
+extension S where T: Hashable {}
+```
+
+## description
+
+``` swift
+var description: String
 ```
 
 ## extendedType
@@ -71,29 +96,4 @@ struct S {}
 protocol P {}
 protocol Q {}
 extension S: P, Q {}
-```
-
-## genericRequirements
-
-The generic parameter requirements for the declaration.
-
-``` swift
-let genericRequirements: [GenericRequirement]
-```
-
-For example,
-the following conditional extension on structure S
-has a single requirement
-that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
-
-``` swift
-struct S<T> {}
-extension S where T: Hashable {}
-```
-
-## description
-
-``` swift
-var description: String
 ```

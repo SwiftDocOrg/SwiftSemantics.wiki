@@ -8,13 +8,19 @@ public struct Enumeration: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Nested Types
 
-  - [Enumeration.Case](Enumeration_Case)
+[`Enumeration.Case`](Enumeration_Case)
 
 ## Initializers
+
+## init?(element:)
+
+``` swift
+private init?(element node: EnumCaseElementSyntax)
+```
 
 ## init(\_:)
 
@@ -24,7 +30,23 @@ Creates an instance initialized with the given syntax node.
 public init(_ node: EnumDeclSyntax)
 ```
 
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+@available(swift, introduced: 0.0.1, deprecated: 0.0.1, message: "Use Enumeration.Case.cases(from:) instead") public init(_ node: EnumCaseDeclSyntax)
+```
+
 ## Properties
+
+## keyword
+
+The enumeration declaration keyword (`enum`).
+
+``` swift
+let keyword: String
+```
 
 ## context
 
@@ -45,6 +67,23 @@ the `context` is `"A.B"`:
 enum A { enum B { enum C {} }
 ```
 
+## genericParameters
+
+The generic parameters for the declaration.
+
+``` swift
+let genericParameters: [GenericParameter]
+```
+
+For example,
+the following declaration of enumeration `E`
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Equatable"`:
+
+``` swift
+enum E<T: Equatable> {}
+```
+
 ## attributes
 
 The enumeration declaration attributes.
@@ -61,20 +100,10 @@ The enumeration declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## keyword
-
-The enumeration declaration keyword (`enum`).
+## description
 
 ``` swift
-let keyword: String
-```
-
-## name
-
-The name of the enumeration.
-
-``` swift
-let name: String
+var description: String
 ```
 
 ## inheritance
@@ -98,21 +127,12 @@ protocol P {}
 enum E: Int, P {}
 ```
 
-## genericParameters
+## name
 
-The generic parameters for the declaration.
-
-``` swift
-let genericParameters: [GenericParameter]
-```
-
-For example,
-the following declaration of enumeration `E`
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Equatable"`:
+The name of the enumeration.
 
 ``` swift
-enum E<T: Equatable> {}
+let name: String
 ```
 
 ## genericRequirements
@@ -137,4 +157,14 @@ enum E<T> where T: Hashable {}
 
 ``` swift
 var description: String
+```
+
+## Methods
+
+## cases(from:)
+
+Creates and returns enumeration cases from an enumeration case declaration.
+
+``` swift
+public static func cases(from node: EnumCaseDeclSyntax) -> [Enumeration.Case]
 ```

@@ -8,7 +8,7 @@ public struct Deinitializer: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -28,12 +28,12 @@ public init(_ node: DeinitializerDeclSyntax)
 let context: String?
 ```
 
-## attributes
+## keyword
 
-The declaration attributes.
+The declaration keyword (`"deinit"`).
 
 ``` swift
-let attributes: [Attribute]
+let keyword: String
 ```
 
 ## modifiers
@@ -44,10 +44,10 @@ The declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## keyword
+## attributes
 
-The declaration keyword (`"deinit"`).
+The declaration attributes.
 
 ``` swift
-let keyword: String
+let attributes: [Attribute]
 ```

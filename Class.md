@@ -8,7 +8,7 @@ public struct Class: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -21,6 +21,14 @@ public init(_ node: ClassDeclSyntax)
 ```
 
 ## Properties
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
 
 ## context
 
@@ -39,38 +47,6 @@ the `context` is `"A.B"`:
 
 ``` swift
 class A { class B { class C {} }
-```
-
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## keyword
-
-The declaration keyword (`"class"`).
-
-``` swift
-let keyword: String
-```
-
-## name
-
-The class name.
-
-``` swift
-let name: String
 ```
 
 ## inheritance
@@ -96,6 +72,28 @@ class B: A {}
 class C: B, P {}
 ```
 
+## description
+
+``` swift
+var description: String
+```
+
+## modifiers
+
+The declaration modifiers.
+
+``` swift
+let modifiers: [Modifier]
+```
+
+## name
+
+The class name.
+
+``` swift
+let name: String
+```
+
 ## genericParameters
 
 The generic parameters for the declaration.
@@ -111,6 +109,14 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 
 ``` swift
 class C<T: Equatable> {}
+```
+
+## keyword
+
+The declaration keyword (`"class"`).
+
+``` swift
+let keyword: String
 ```
 
 ## genericRequirements
@@ -129,10 +135,4 @@ conforms to the type identified as `"Hahable"`:
 
 ``` swift
 class C<T> where T: Hashable {}
-```
-
-## description
-
-``` swift
-var description: String
 ```

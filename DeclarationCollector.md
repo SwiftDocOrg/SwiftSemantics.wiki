@@ -23,10 +23,6 @@ tree.walk(&collector)
 collector.enumerations.first?.name // "E"
 ```
 
-## Inheritance
-
-`SyntaxVisitor`
-
 ## Initializers
 
 ## init()
@@ -39,70 +35,6 @@ public init()
 
 ## Properties
 
-## associatedTypes
-
-The collected associated type declarations.
-
-``` swift
-var associatedTypes: [AssociatedType] = []
-```
-
-## classes
-
-The collected class declarations.
-
-``` swift
-var classes: [Class] = []
-```
-
-## conditionalCompilationBlocks
-
-The collected conditional compilation block declarations.
-
-``` swift
-var conditionalCompilationBlocks: [ConditionalCompilationBlock] = []
-```
-
-## deinitializers
-
-The collected deinitializer declarations.
-
-``` swift
-var deinitializers: [Deinitializer] = []
-```
-
-## enumerations
-
-The collected enumeration declarations.
-
-``` swift
-var enumerations: [Enumeration] = []
-```
-
-## enumerationCases
-
-The collected enumeration case declarations.
-
-``` swift
-var enumerationCases: [Enumeration.Case] = []
-```
-
-## extensions
-
-The collected extension declarations.
-
-``` swift
-var extensions: [Extension] = []
-```
-
-## functions
-
-The collected function declarations.
-
-``` swift
-var functions: [Function] = []
-```
-
 ## imports
 
 The collected import declarations.
@@ -111,44 +43,12 @@ The collected import declarations.
 var imports: [Import] = []
 ```
 
-## initializers
+## associatedTypes
 
-The collected initializer declarations.
-
-``` swift
-var initializers: [Initializer] = []
-```
-
-## operators
-
-The collected operator declarations.
+The collected associated type declarations.
 
 ``` swift
-var operators: [Operator] = []
-```
-
-## precedenceGroups
-
-The collected precedence group declarations.
-
-``` swift
-var precedenceGroups: [PrecedenceGroup] = []
-```
-
-## protocols
-
-The collected protocol declarations.
-
-``` swift
-var protocols: [Protocol] = []
-```
-
-## structures
-
-The collected structure declarations.
-
-``` swift
-var structures: [Structure] = []
+var associatedTypes: [AssociatedType] = []
 ```
 
 ## subscripts
@@ -159,12 +59,76 @@ The collected subscript declarations.
 var subscripts: [Subscript] = []
 ```
 
+## initializers
+
+The collected initializer declarations.
+
+``` swift
+var initializers: [Initializer] = []
+```
+
+## deinitializers
+
+The collected deinitializer declarations.
+
+``` swift
+var deinitializers: [Deinitializer] = []
+```
+
+## structures
+
+The collected structure declarations.
+
+``` swift
+var structures: [Structure] = []
+```
+
+## extensions
+
+The collected extension declarations.
+
+``` swift
+var extensions: [Extension] = []
+```
+
+## protocols
+
+The collected protocol declarations.
+
+``` swift
+var protocols: [Protocol] = []
+```
+
 ## typealiases
 
 The collected type alias declarations.
 
 ``` swift
 var typealiases: [Typealias] = []
+```
+
+## enumerations
+
+The collected enumeration declarations.
+
+``` swift
+var enumerations: [Enumeration] = []
+```
+
+## precedenceGroups
+
+The collected precedence group declarations.
+
+``` swift
+var precedenceGroups: [PrecedenceGroup] = []
+```
+
+## classes
+
+The collected class declarations.
+
+``` swift
+var classes: [Class] = []
 ```
 
 ## variables
@@ -175,31 +139,39 @@ The collected variable declarations.
 var variables: [Variable] = []
 ```
 
+## conditionalCompilationBlocks
+
+The collected conditional compilation block declarations.
+
+``` swift
+var conditionalCompilationBlocks: [ConditionalCompilationBlock] = []
+```
+
+## operators
+
+The collected operator declarations.
+
+``` swift
+var operators: [Operator] = []
+```
+
+## functions
+
+The collected function declarations.
+
+``` swift
+var functions: [Function] = []
+```
+
+## enumerationCases
+
+The collected enumeration case declarations.
+
+``` swift
+var enumerationCases: [Enumeration.Case] = []
+```
+
 ## Methods
-
-## visit(\_:)
-
-Called when visiting an `AssociatedtypeDeclSyntax` node
-
-``` swift
-public func visit(_ node: AssociatedtypeDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting a `ClassDeclSyntax` node
-
-``` swift
-public func visit(_ node: ClassDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting a `DeinitializerDeclSyntax` node
-
-``` swift
-public func visit(_ node: DeinitializerDeclSyntax) -> SyntaxVisitorContinueKind
-```
 
 ## visit(\_:)
 
@@ -211,82 +183,10 @@ public func visit(_ node: EnumDeclSyntax) -> SyntaxVisitorContinueKind
 
 ## visit(\_:)
 
-Called when visiting an `EnumCaseDeclSyntax` node
-
-``` swift
-public func visit(_ node: EnumCaseDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting an `ExtensionDeclSyntax` node
-
-``` swift
-public func visit(_ node: ExtensionDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting a `FunctionDeclSyntax` node
-
-``` swift
-public func visit(_ node: FunctionDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting an `IfConfigDeclSyntax` node
-
-``` swift
-public func visit(_ node: IfConfigDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting an `ImportDeclSyntax` node
-
-``` swift
-public func visit(_ node: ImportDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
 Called when visiting an `InitializerDeclSyntax` node
 
 ``` swift
 public func visit(_ node: InitializerDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting an `OperatorDeclSyntax` node
-
-``` swift
-public func visit(_ node: OperatorDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting a `PrecedenceGroupDeclSyntax` node
-
-``` swift
-public func visit(_ node: PrecedenceGroupDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting a `ProtocolDeclSyntax` node
-
-``` swift
-public func visit(_ node: ProtocolDeclSyntax) -> SyntaxVisitorContinueKind
-```
-
-## visit(\_:)
-
-Called when visiting a `SubscriptDeclSyntax` node
-
-``` swift
-public func visit(_ node: SubscriptDeclSyntax) -> SyntaxVisitorContinueKind
 ```
 
 ## visit(\_:)
@@ -307,8 +207,104 @@ public func visit(_ node: TypealiasDeclSyntax) -> SyntaxVisitorContinueKind
 
 ## visit(\_:)
 
+Called when visiting a `SubscriptDeclSyntax` node
+
+``` swift
+public func visit(_ node: SubscriptDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting an `EnumCaseDeclSyntax` node
+
+``` swift
+public func visit(_ node: EnumCaseDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting an `ExtensionDeclSyntax` node
+
+``` swift
+public func visit(_ node: ExtensionDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting an `OperatorDeclSyntax` node
+
+``` swift
+public func visit(_ node: OperatorDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting a `PrecedenceGroupDeclSyntax` node
+
+``` swift
+public func visit(_ node: PrecedenceGroupDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
 Called when visiting a `VariableDeclSyntax` node
 
 ``` swift
 public func visit(_ node: VariableDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting a `FunctionDeclSyntax` node
+
+``` swift
+public func visit(_ node: FunctionDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting an `AssociatedtypeDeclSyntax` node
+
+``` swift
+public func visit(_ node: AssociatedtypeDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting a `DeinitializerDeclSyntax` node
+
+``` swift
+public func visit(_ node: DeinitializerDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting a `ClassDeclSyntax` node
+
+``` swift
+public func visit(_ node: ClassDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting a `ProtocolDeclSyntax` node
+
+``` swift
+public func visit(_ node: ProtocolDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting an `IfConfigDeclSyntax` node
+
+``` swift
+public func visit(_ node: IfConfigDeclSyntax) -> SyntaxVisitorContinueKind
+```
+
+## visit(\_:)
+
+Called when visiting an `ImportDeclSyntax` node
+
+``` swift
+public func visit(_ node: ImportDeclSyntax) -> SyntaxVisitorContinueKind
 ```

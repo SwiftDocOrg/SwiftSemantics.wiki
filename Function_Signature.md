@@ -8,19 +8,21 @@ public struct Signature: Hashable, Codable
 
 ## Inheritance
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`
 
-## Initializers
+## Nested Types
 
-## init(\_:)
-
-Creates an instance initialized with the given syntax node.
-
-``` swift
-public init(_ node: FunctionSignatureSyntax)
-```
+[`Function.Signature.Parameter`](Function_Signature_Parameter)
 
 ## Properties
+
+## throwsOrRethrowsKeyword
+
+The `throws` or `rethrows` keyword, if any.
+
+``` swift
+let throwsOrRethrowsKeyword: String?
+```
 
 ## input
 
@@ -36,18 +38,4 @@ The function output, if any.
 
 ``` swift
 let output: String?
-```
-
-## throwsOrRethrowsKeyword
-
-The `throws` or `rethrows` keyword, if any.
-
-``` swift
-let throwsOrRethrowsKeyword: String?
-```
-
-## description
-
-``` swift
-var description: String
 ```

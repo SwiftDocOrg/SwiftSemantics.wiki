@@ -8,7 +8,7 @@ public struct Protocol: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -22,12 +22,26 @@ public init(_ node: ProtocolDeclSyntax)
 
 ## Properties
 
-## attributes
+## keyword
 
-The declaration attributes.
+The declaration keyword (`"protocol"`).
 
 ``` swift
-let attributes: [Attribute]
+let keyword: String
+```
+
+## description
+
+``` swift
+var description: String
+```
+
+## name
+
+The protocol name.
+
+``` swift
+let name: String
 ```
 
 ## modifiers
@@ -38,20 +52,12 @@ The declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## keyword
+## attributes
 
-The declaration keyword (`"protocol"`).
-
-``` swift
-let keyword: String
-```
-
-## name
-
-The protocol name.
+The declaration attributes.
 
 ``` swift
-let name: String
+let attributes: [Attribute]
 ```
 
 ## inheritance
@@ -69,10 +75,4 @@ the `inheritance` of protocol `P` is `["Q"]`:
 ``` swift
 protocol Q {}
 protocol P: Q {}
-```
-
-## description
-
-``` swift
-var description: String
 ```

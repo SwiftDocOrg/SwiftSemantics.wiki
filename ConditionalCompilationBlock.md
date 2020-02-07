@@ -8,13 +8,19 @@ public struct ConditionalCompilationBlock: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Nested Types
 
-  - [ConditionalCompilationBlock.Branch](ConditionalCompilationBlock_Branch)
+[`ConditionalCompilationBlock.Branch`](ConditionalCompilationBlock_Branch)
 
 ## Initializers
+
+## init(from:)
+
+``` swift
+public init(from decoder: Decoder) throws
+```
 
 ## init(\_:)
 
@@ -24,7 +30,37 @@ Creates an instance initialized with the given syntax node.
 public init(_ node: IfConfigDeclSyntax)
 ```
 
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init(_ node: IfConfigClauseSyntax)
+```
+
 ## Properties
+
+## branches
+
+The conditional compilation block branches.
+
+``` swift
+let branches: [Branch]
+```
+
+For example,
+the following compilation block declaration has two branches:
+
+``` swift
+#if true
+enum A {}
+#else
+enum B {}
+#endif
+```
+
+The first branch has the keyword `#if` and condition `"true"`.
+The second branch has the keyword `#else` and no condition.
 
 ## context
 
@@ -51,24 +87,10 @@ enum A {
 }
 ```
 
-## branches
+## Methods
 
-The conditional compilation block branches.
-
-``` swift
-let branches: [Branch]
-```
-
-For example,
-the following compilation block declaration has two branches:
+## encode(to:)
 
 ``` swift
-#if true
-enum A {}
-#else
-enum B {}
-#endif
+public func encode(to encoder: Encoder) throws
 ```
-
-The first branch has the keyword `#if` and condition `"true"`.
-The second branch has the keyword `#else` and no condition.

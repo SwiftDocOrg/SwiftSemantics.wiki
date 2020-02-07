@@ -8,7 +8,7 @@ public struct AssociatedType: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -21,6 +21,30 @@ public init(_ node: AssociatedtypeDeclSyntax)
 ```
 
 ## Properties
+
+## keyword
+
+The declaration keyword (`"associatedtype"`).
+
+``` swift
+let keyword: String
+```
+
+## name
+
+The associated type name.
+
+``` swift
+let name: String
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
 
 ## context
 
@@ -39,12 +63,10 @@ the `context` is `"P"`:
 protocol P { associatedtype T }
 ```
 
-## attributes
-
-The declaration attributes.
+## description
 
 ``` swift
-let attributes: [Attribute]
+var description: String
 ```
 
 ## modifiers
@@ -53,20 +75,4 @@ The declaration modifiers.
 
 ``` swift
 let modifiers: [Modifier]
-```
-
-## keyword
-
-The declaration keyword (`"associatedtype"`).
-
-``` swift
-let keyword: String
-```
-
-## name
-
-The associated type name.
-
-``` swift
-let name: String
 ```

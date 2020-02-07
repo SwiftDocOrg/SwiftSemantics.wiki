@@ -21,17 +21,13 @@ rather than `0` (`5 - (7 - 2)`).
 
 ## Inheritance
 
-`String`, `Hashable`, `Codable`
+`Codable`, `Hashable`, `String`
+
+## Nested Types
+
+[`PrecedenceGroup.Associativity.Relation`](PrecedenceGroup_Associativity_Relation)
 
 ## Enumeration Cases
-
-## left
-
-Left-associative (operations are grouped from the left).
-
-``` swift
-case left
-```
 
 ## right
 
@@ -41,12 +37,10 @@ Right-associative (operations are grouped from the right).
 case right
 ```
 
-## Initializers
+## left
 
-## init?(\_:)
-
-Creates an instance initialized with the given syntax node.
+Left-associative (operations are grouped from the left).
 
 ``` swift
-public init?(_ node: PrecedenceGroupAssociativitySyntax)
+case left
 ```

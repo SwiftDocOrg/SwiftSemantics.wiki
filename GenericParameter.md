@@ -19,7 +19,7 @@ struct S<T, U: Equatable>
 
 ## Inheritance
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`
 
 ## Initializers
 
@@ -33,20 +33,20 @@ public init(_ node: GenericParameterSyntax)
 
 ## Properties
 
-## attributes
-
-The generic parameter attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
 ## name
 
 The generic parameter name.
 
 ``` swift
 let name: String
+```
+
+## attributes
+
+The generic parameter attributes.
+
+``` swift
+let attributes: [Attribute]
 ```
 
 ## type

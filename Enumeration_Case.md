@@ -8,9 +8,23 @@ public struct Case: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
+
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init(_ node: EnumDeclSyntax)
+```
+
+## init?(element:)
+
+``` swift
+private init?(element node: EnumCaseElementSyntax)
+```
 
 ## init(\_:)
 
@@ -21,6 +35,66 @@ Creates an instance initialized with the given syntax node.
 ```
 
 ## Properties
+
+## associatedValue
+
+The associated values of the enumeration case, if any.
+
+``` swift
+let associatedValue: [Function.Parameter]?
+```
+
+## modifiers
+
+The declaration modifiers.
+
+``` swift
+let modifiers: [Modifier]
+```
+
+## name
+
+The enumeration case name.
+
+``` swift
+let name: String
+```
+
+## description
+
+``` swift
+var description: String
+```
+
+## description
+
+``` swift
+var description: String
+```
+
+## keyword
+
+The declaration keyword (`"case"`).
+
+``` swift
+let keyword: String
+```
+
+## rawValue
+
+The raw value of the enumeration case, if any.
+
+``` swift
+let rawValue: String?
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
 
 ## context
 
@@ -39,60 +113,6 @@ the `context` is `"A.B"`:
 
 ``` swift
 enum A { enum B { enum C { case c } }
-```
-
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## keyword
-
-The declaration keyword (`"case"`).
-
-``` swift
-let keyword: String
-```
-
-## name
-
-The enumeration case name.
-
-``` swift
-let name: String
-```
-
-## associatedValue
-
-The associated values of the enumeration case, if any.
-
-``` swift
-let associatedValue: [Function.Parameter]?
-```
-
-## rawValue
-
-The raw value of the enumeration case, if any.
-
-``` swift
-let rawValue: String?
-```
-
-## description
-
-``` swift
-var description: String
 ```
 
 ## Methods

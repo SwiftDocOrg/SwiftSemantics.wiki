@@ -8,9 +8,17 @@ public enum Kind
 
 ## Inheritance
 
-`String`, `Hashable`, `Codable`
+`Codable`, `Hashable`, `String`
 
 ## Enumeration Cases
+
+## postfix
+
+A unary operator that comes after its operand.
+
+``` swift
+case postfix
+```
 
 ## prefix
 
@@ -28,10 +36,74 @@ An binary operator that comes between its operands.
 case infix
 ```
 
-## postfix
+## Initializers
 
-A unary operator that comes after its operand.
+## init?(\_:)
 
 ``` swift
-case postfix
+init?(_ modifiers: [Modifier])
+```
+
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init(_ node: OperatorDeclSyntax)
+```
+
+## Properties
+
+## name
+
+The operator name.
+
+``` swift
+let name: String
+```
+
+## modifiers
+
+The declaration modifiers.
+
+``` swift
+let modifiers: [Modifier]
+```
+
+## context
+
+``` swift
+let context: String?
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
+## keyword
+
+The declaration keyword (`"operator"`).
+
+``` swift
+let keyword: String
+```
+
+## kind
+
+The kind of operator (prefix, infix, or postfix).
+
+``` swift
+var kind: Kind
+```
+
+## Methods
+
+## isValidIdentifier(\_:)
+
+``` swift
+static func isValidIdentifier(_ string: String) -> Bool
 ```

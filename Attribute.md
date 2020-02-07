@@ -13,11 +13,11 @@ a function may be called without using the result.
 
 ## Inheritance
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`
 
 ## Nested Types
 
-  - [Attribute.Argument](Attribute_Argument)
+[`Attribute.Argument`](Attribute_Argument)
 
 ## Initializers
 
@@ -30,6 +30,14 @@ public init(_ node: AttributeSyntax)
 ```
 
 ## Properties
+
+## arguments
+
+The attribute's arguments, if any.
+
+``` swift
+let arguments: [Argument]
+```
 
 ## name
 
@@ -48,12 +56,10 @@ the name of the attribute in the following declaration is `"available"`:
 @available(macOS 10.15, iOS 13, *)
 ```
 
-## arguments
-
-The attribute's arguments, if any.
+## description
 
 ``` swift
-let arguments: [Argument]
+var description: String
 ```
 
 ## description

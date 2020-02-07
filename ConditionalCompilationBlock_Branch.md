@@ -8,16 +8,16 @@ public enum Branch
 
 ## Inheritance
 
-`Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Hashable`
 
 ## Enumeration Cases
 
-## if
+## else
 
-An `#if` branch.
+An `#else` branch.
 
 ``` swift
-case if(: String)
+case else
 ```
 
 ## elseif
@@ -28,15 +28,35 @@ An `#elseif` branch.
 case elseif(: String)
 ```
 
-## else
+## if
 
-An `#else` branch.
+An `#if` branch.
 
 ``` swift
-case else
+case if(: String)
 ```
 
 ## Initializers
+
+## init(from:)
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
+## init?(keyword:condition:)
+
+``` swift
+init?(keyword: String, condition: String?)
+```
+
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init(_ node: IfConfigDeclSyntax)
+```
 
 ## init(\_:)
 
@@ -46,21 +66,7 @@ Creates an instance initialized with the given syntax node.
 public init(_ node: IfConfigClauseSyntax)
 ```
 
-## init(from:)
-
-``` swift
-public init(from decoder: Decoder) throws
-```
-
 ## Properties
-
-## keyword
-
-The branch keyword, either `"#if"`, `"#elseif"`, or `"#else"`.
-
-``` swift
-var keyword: String
-```
 
 ## condition
 
@@ -72,6 +78,14 @@ var condition: String?
 
 This value is present when `keyword` is equal to `"#if"` or `#elseif`
 and `nil` when `keyword` is  equal to `"#else"`.
+
+## keyword
+
+The branch keyword, either `"#if"`, `"#elseif"`, or `"#else"`.
+
+``` swift
+var keyword: String
+```
 
 ## Methods
 

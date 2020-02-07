@@ -8,7 +8,7 @@ public struct Import: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -22,12 +22,10 @@ public init(_ node: ImportDeclSyntax)
 
 ## Properties
 
-## attributes
-
-The declaration attributes.
+## pathComponents
 
 ``` swift
-let attributes: [Attribute]
+let pathComponents: [String]
 ```
 
 ## modifiers
@@ -46,20 +44,22 @@ The import keyword (`"import"`).
 let keyword: String
 ```
 
-## kind
-
-``` swift
-let kind: String?
-```
-
-## pathComponents
-
-``` swift
-let pathComponents: [String]
-```
-
 ## description
 
 ``` swift
 var description: String
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
+## kind
+
+``` swift
+let kind: String?
 ```

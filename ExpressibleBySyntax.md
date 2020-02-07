@@ -6,11 +6,13 @@ A type that can be initialized with a Swift syntax node.
 public protocol ExpressibleBySyntax
 ```
 
-## Conforming Types
+## Requirements
 
-[`AssociatedType`](AssociatedType), [`Attribute`](Attribute), [`Class`](Class), [`ConditionalCompilationBlock`](ConditionalCompilationBlock), [`ConditionalCompilationBlock.Branch`](ConditionalCompilationBlock_Branch), [`Deinitializer`](Deinitializer), [`Enumeration`](Enumeration), [`Extension`](Extension), [`Function`](Function), [`Function.Parameter`](Function_Parameter), [`Function.Signature`](Function_Signature), [`GenericParameter`](GenericParameter), [`Import`](Import), [`Initializer`](Initializer), [`Modifier`](Modifier), [`Operator`](Operator), [`PrecedenceGroup`](PrecedenceGroup), [`Protocol`](Protocol), [`Structure`](Structure), [`Subscript`](Subscript), [`Typealias`](Typealias), [`Variable`](Variable), [`Variable.Accessor`](Variable_Accessor)
+## Syntax
 
-## Required Initializers
+``` swift
+associatedtype Syntax
+```
 
 ## init(\_:)
 

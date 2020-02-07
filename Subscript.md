@@ -8,7 +8,7 @@ public struct Subscript: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -21,74 +21,6 @@ public init(_ node: SubscriptDeclSyntax)
 ```
 
 ## Properties
-
-## context
-
-A dot-delimited (`.`) path used to qualify the function name
-within the module scope of the declaration,
-or `nil` if the function isn't nested
-(that is, declared at the top-level scope of a module).
-
-``` swift
-let context: String?
-```
-
-For example,
-given the following declaration of a subscript,
-the `context` is `"A.B"`:
-
-``` swift
-enum A { struct B { subscript(index: Int) -> Int? { ... } } }
-```
-
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## keyword
-
-The declaration keyword (`"subscript"`).
-
-``` swift
-let keyword: String
-```
-
-## indices
-
-The subscript indices.
-
-``` swift
-let indices: [Function.Parameter]
-```
-
-## genericParameters
-
-The generic parameters for the declaration.
-
-``` swift
-let genericParameters: [GenericParameter]
-```
-
-For example,
-the following subscript declaration
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Equatable"`:
-
-``` swift
-subscript<T: Equatable>(value: T) {}
-```
 
 ## genericRequirements
 
@@ -116,6 +48,39 @@ The return type of the subscript.
 let returnType: String
 ```
 
+## genericParameters
+
+The generic parameters for the declaration.
+
+``` swift
+let genericParameters: [GenericParameter]
+```
+
+For example,
+the following subscript declaration
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Equatable"`:
+
+``` swift
+subscript<T: Equatable>(value: T) {}
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
+## keyword
+
+The declaration keyword (`"subscript"`).
+
+``` swift
+let keyword: String
+```
+
 ## accessors
 
 The subscript getter and/or setter.
@@ -124,8 +89,43 @@ The subscript getter and/or setter.
 let accessors: [Variable.Accessor]
 ```
 
+## context
+
+A dot-delimited (`.`) path used to qualify the function name
+within the module scope of the declaration,
+or `nil` if the function isn't nested
+(that is, declared at the top-level scope of a module).
+
+``` swift
+let context: String?
+```
+
+For example,
+given the following declaration of a subscript,
+the `context` is `"A.B"`:
+
+``` swift
+enum A { struct B { subscript(index: Int) -> Int? { ... } } }
+```
+
 ## description
 
 ``` swift
 var description: String
+```
+
+## indices
+
+The subscript indices.
+
+``` swift
+let indices: [Function.Parameter]
+```
+
+## modifiers
+
+The declaration modifiers.
+
+``` swift
+let modifiers: [Modifier]
 ```

@@ -8,7 +8,7 @@ public struct Typealias: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Initializers
 
@@ -21,52 +21,6 @@ public init(_ node: TypealiasDeclSyntax)
 ```
 
 ## Properties
-
-## context
-
-``` swift
-let context: String?
-```
-
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## keyword
-
-The declaration keyword (`"typealias"`).
-
-``` swift
-let keyword: String
-```
-
-## name
-
-The type alias name.
-
-``` swift
-let name: String
-```
-
-## initializedType
-
-The initialized type, if any.
-
-``` swift
-let initializedType: String?
-```
 
 ## genericParameters
 
@@ -101,4 +55,56 @@ conforms to the type identified as `"Numeric"`:
 
 ``` swift
 typealias ArrayOfNumbers<T> = Array<T> where T: Numeric
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
+## initializedType
+
+The initialized type, if any.
+
+``` swift
+let initializedType: String?
+```
+
+## description
+
+``` swift
+var description: String
+```
+
+## name
+
+The type alias name.
+
+``` swift
+let name: String
+```
+
+## modifiers
+
+The declaration modifiers.
+
+``` swift
+let modifiers: [Modifier]
+```
+
+## context
+
+``` swift
+let context: String?
+```
+
+## keyword
+
+The declaration keyword (`"typealias"`).
+
+``` swift
+let keyword: String
 ```

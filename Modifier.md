@@ -23,7 +23,7 @@ public private(set) var title: String
 
 ## Inheritance
 
-`Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`
 
 ## Initializers
 
@@ -36,6 +36,12 @@ public init(_ node: DeclModifierSyntax)
 ```
 
 ## Properties
+
+## description
+
+``` swift
+var description: String
+```
 
 ## name
 
@@ -51,10 +57,4 @@ The modifier detail, if any.
 
 ``` swift
 let detail: String?
-```
-
-## description
-
-``` swift
-var description: String
 ```

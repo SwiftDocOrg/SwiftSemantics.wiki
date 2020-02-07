@@ -8,13 +8,33 @@ public struct Variable: Declaration, Hashable, Codable
 
 ## Inheritance
 
-[`Declaration`](Declaration), `Hashable`, `Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](ExpressibleBySyntax)
+`Codable`, `Hashable`, [`Declaration`](Declaration)
 
 ## Nested Types
 
-  - [Variable.Accessor](Variable_Accessor)
+[`Variable.Accessor`](Variable_Accessor)
 
 ## Initializers
+
+## init(\_:)
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+@available(swift, introduced: 0.0.1, deprecated: 0.0.1, message: "Use Variable.Accessor.accessors(from:) instead") public init(_ node: AccessorDeclSyntax)
+```
+
+## init?(accessor:)
+
+``` swift
+private init?(accessor node: AccessorDeclSyntax)
+```
+
+## init?(binding:)
+
+``` swift
+private init?(binding node: PatternBindingSyntax)
+```
 
 ## init(\_:)
 
@@ -26,26 +46,12 @@ Creates an instance initialized with the given syntax node.
 
 ## Properties
 
-## context
+## accessors
+
+The variable or property accessors.
 
 ``` swift
-let context: String?
-```
-
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
+let accessors: [Accessor]
 ```
 
 ## keyword
@@ -56,12 +62,34 @@ The declaration keyword (`"let"` or `"var"`).
 let keyword: String
 ```
 
+## initializedValue
+
+The initialized value for the declaration, if any.
+
+``` swift
+let initializedValue: String?
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
 ## name
 
 The name of the property or top-level variable or constant.
 
 ``` swift
 let name: String
+```
+
+## description
+
+``` swift
+var description: String
 ```
 
 ## typeAnnotation
@@ -72,29 +100,27 @@ The type annotation for the declaration, if any.
 let typeAnnotation: String?
 ```
 
-## initializedValue
-
-The initialized value for the declaration, if any.
+## context
 
 ``` swift
-let initializedValue: String?
+let context: String?
 ```
 
-## accessors
+## modifiers
 
-The variable or property accessors.
-
-``` swift
-let accessors: [Accessor]
-```
-
-## description
+The declaration modifiers.
 
 ``` swift
-var description: String
+let modifiers: [Modifier]
 ```
 
 ## Methods
+
+## accessors(from:)
+
+``` swift
+public static func accessors(from node: AccessorBlockSyntax?) -> [Variable.Accessor]
+```
 
 ## variables(from:)
 
