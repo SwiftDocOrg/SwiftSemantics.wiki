@@ -22,12 +22,6 @@ public init(_ node: ImportDeclSyntax)
 
 ## Properties
 
-## pathComponents
-
-``` swift
-let pathComponents: [String]
-```
-
 ## modifiers
 
 The declaration modifiers.
@@ -42,6 +36,12 @@ The import keyword (`"import"`).
 
 ``` swift
 let keyword: String
+```
+
+## pathComponents
+
+``` swift
+let pathComponents: [String]
 ```
 
 ## description

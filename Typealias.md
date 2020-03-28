@@ -22,21 +22,26 @@ public init(_ node: TypealiasDeclSyntax)
 
 ## Properties
 
-## genericParameters
-
-The generic parameters for the declaration.
+## description
 
 ``` swift
-let genericParameters: [GenericParameter]
+var description: String
 ```
 
-For example,
-the following typealias declaration
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Comparable"`:
+## keyword
+
+The declaration keyword (`"typealias"`).
 
 ``` swift
-typealias SortableArray<T: Comparable> = Array<T>
+let keyword: String
+```
+
+## initializedType
+
+The initialized type, if any.
+
+``` swift
+let initializedType: String?
 ```
 
 ## genericRequirements
@@ -57,34 +62,29 @@ conforms to the type identified as `"Numeric"`:
 typealias ArrayOfNumbers<T> = Array<T> where T: Numeric
 ```
 
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## initializedType
-
-The initialized type, if any.
-
-``` swift
-let initializedType: String?
-```
-
-## description
-
-``` swift
-var description: String
-```
-
 ## name
 
 The type alias name.
 
 ``` swift
 let name: String
+```
+
+## genericParameters
+
+The generic parameters for the declaration.
+
+``` swift
+let genericParameters: [GenericParameter]
+```
+
+For example,
+the following typealias declaration
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Comparable"`:
+
+``` swift
+typealias SortableArray<T: Comparable> = Array<T>
 ```
 
 ## modifiers
@@ -95,16 +95,10 @@ The declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## context
+## attributes
+
+The declaration attributes.
 
 ``` swift
-let context: String?
-```
-
-## keyword
-
-The declaration keyword (`"typealias"`).
-
-``` swift
-let keyword: String
+let attributes: [Attribute]
 ```

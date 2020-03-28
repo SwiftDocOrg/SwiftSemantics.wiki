@@ -31,14 +31,6 @@ public init(_ node: AttributeSyntax)
 
 ## Properties
 
-## arguments
-
-The attribute's arguments, if any.
-
-``` swift
-let arguments: [Argument]
-```
-
 ## name
 
 The attribute name.
@@ -66,4 +58,12 @@ var description: String
 
 ``` swift
 var description: String
+```
+
+## arguments
+
+The attribute's arguments, if any.
+
+``` swift
+let arguments: [Argument]
 ```

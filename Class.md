@@ -22,6 +22,39 @@ public init(_ node: ClassDeclSyntax)
 
 ## Properties
 
+## genericParameters
+
+The generic parameters for the declaration.
+
+``` swift
+let genericParameters: [GenericParameter]
+```
+
+For example,
+the following declaration of class `C`
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Equatable"`:
+
+``` swift
+class C<T: Equatable> {}
+```
+
+## name
+
+The class name.
+
+``` swift
+let name: String
+```
+
+## keyword
+
+The declaration keyword (`"class"`).
+
+``` swift
+let keyword: String
+```
+
 ## attributes
 
 The declaration attributes.
@@ -30,23 +63,28 @@ The declaration attributes.
 let attributes: [Attribute]
 ```
 
-## context
-
-A dot-delimited (`.`) path used to qualify the class name
-within the module scope of the declaration,
-or `nil` if the class isn't nested
-(that is, declared at the top-level scope of a module).
+## description
 
 ``` swift
-let context: String?
+var description: String
+```
+
+## genericRequirements
+
+The generic parameter requirements for the declaration.
+
+``` swift
+let genericRequirements: [GenericRequirement]
 ```
 
 For example,
-given the following declaration of a class `C`,
-the `context` is `"A.B"`:
+the following declaration of class `C`
+has a single requirement
+that its generic parameter identified as `"T"`
+conforms to the type identified as `"Hahable"`:
 
 ``` swift
-class A { class B { class C {} }
+class C<T> where T: Hashable {}
 ```
 
 ## inheritance
@@ -72,67 +110,10 @@ class B: A {}
 class C: B, P {}
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
 ## modifiers
 
 The declaration modifiers.
 
 ``` swift
 let modifiers: [Modifier]
-```
-
-## name
-
-The class name.
-
-``` swift
-let name: String
-```
-
-## genericParameters
-
-The generic parameters for the declaration.
-
-``` swift
-let genericParameters: [GenericParameter]
-```
-
-For example,
-the following declaration of class `C`
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Equatable"`:
-
-``` swift
-class C<T: Equatable> {}
-```
-
-## keyword
-
-The declaration keyword (`"class"`).
-
-``` swift
-let keyword: String
-```
-
-## genericRequirements
-
-The generic parameter requirements for the declaration.
-
-``` swift
-let genericRequirements: [GenericRequirement]
-```
-
-For example,
-the following declaration of class `C`
-has a single requirement
-that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
-
-``` swift
-class C<T> where T: Hashable {}
 ```

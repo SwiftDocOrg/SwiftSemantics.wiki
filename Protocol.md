@@ -22,18 +22,18 @@ public init(_ node: ProtocolDeclSyntax)
 
 ## Properties
 
+## description
+
+``` swift
+var description: String
+```
+
 ## keyword
 
 The declaration keyword (`"protocol"`).
 
 ``` swift
 let keyword: String
-```
-
-## description
-
-``` swift
-var description: String
 ```
 
 ## name
@@ -52,14 +52,6 @@ The declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
 ## inheritance
 
 A list of adopted protocols.
@@ -75,4 +67,12 @@ the `inheritance` of protocol `P` is `["Q"]`:
 ``` swift
 protocol Q {}
 protocol P: Q {}
+```
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
 ```

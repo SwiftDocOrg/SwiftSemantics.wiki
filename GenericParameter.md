@@ -41,14 +41,6 @@ The generic parameter name.
 let name: String
 ```
 
-## attributes
-
-The generic parameter attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
 ## type
 
 The generic parameter type, if any.
@@ -61,4 +53,12 @@ let type: String?
 
 ``` swift
 var description: String
+```
+
+## attributes
+
+The generic parameter attributes.
+
+``` swift
+let attributes: [Attribute]
 ```

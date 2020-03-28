@@ -17,34 +17,6 @@ conforms to the type identified by `"Equatable"`.
 
 `Codable`, `Hashable`, `String`
 
-## Enumeration Cases
-
-## conformance
-
-The type identified on the left-hand side conforms to
-the type identified on the right-hand side of the generic requirement.
-
-``` swift
-case conformance
-```
-
-## sameType
-
-The type identified on the left-hand side is equivalent to
-the type identified on the right-hand side of the generic requirement.
-
-``` swift
-case sameType
-```
-
-## Initializers
-
-## init?(\_:)
-
-``` swift
-private init?(_ node: GenericRequirementListSyntax.Element)
-```
-
 ## Properties
 
 ## leftTypeIdentifier
@@ -88,7 +60,9 @@ generic requirement list syntax node.
 public static func genericRequirements(from node: GenericRequirementListSyntax?) -> [GenericRequirement]
 ```
 
-  - Parameter from: The generic requirement list syntax node, or `nil`.
+### Parameters
+
+  - from: The generic requirement list syntax node, or `nil`.
 
 ### Returns
 

@@ -26,21 +26,3 @@ rather than `0` (`5 - (7 - 2)`).
 ## Nested Types
 
 [`PrecedenceGroup.Associativity.Relation`](PrecedenceGroup_Associativity_Relation)
-
-## Enumeration Cases
-
-## right
-
-Right-associative (operations are grouped from the right).
-
-``` swift
-case right
-```
-
-## left
-
-Left-associative (operations are grouped from the left).
-
-``` swift
-case left
-```

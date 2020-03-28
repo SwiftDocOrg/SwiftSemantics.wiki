@@ -22,32 +22,6 @@ public init(_ node: SubscriptDeclSyntax)
 
 ## Properties
 
-## genericRequirements
-
-The generic parameter requirements for the declaration.
-
-``` swift
-let genericRequirements: [GenericRequirement]
-```
-
-For example,
-the following subscript declaration
-has a single requirement
-that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
-
-``` swift
-subscript<T>(value: T) where T: Hashable {}
-```
-
-## returnType
-
-The return type of the subscript.
-
-``` swift
-let returnType: String
-```
-
 ## genericParameters
 
 The generic parameters for the declaration.
@@ -65,12 +39,10 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 subscript<T: Equatable>(value: T) {}
 ```
 
-## attributes
-
-The declaration attributes.
+## description
 
 ``` swift
-let attributes: [Attribute]
+var description: String
 ```
 
 ## keyword
@@ -81,6 +53,14 @@ The declaration keyword (`"subscript"`).
 let keyword: String
 ```
 
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
 ## accessors
 
 The subscript getter and/or setter.
@@ -89,29 +69,20 @@ The subscript getter and/or setter.
 let accessors: [Variable.Accessor]
 ```
 
-## context
+## modifiers
 
-A dot-delimited (`.`) path used to qualify the function name
-within the module scope of the declaration,
-or `nil` if the function isn't nested
-(that is, declared at the top-level scope of a module).
+The declaration modifiers.
 
 ``` swift
-let context: String?
+let modifiers: [Modifier]
 ```
 
-For example,
-given the following declaration of a subscript,
-the `context` is `"A.B"`:
+## returnType
+
+The return type of the subscript.
 
 ``` swift
-enum A { struct B { subscript(index: Int) -> Int? { ... } } }
-```
-
-## description
-
-``` swift
-var description: String
+let returnType: String
 ```
 
 ## indices
@@ -122,10 +93,20 @@ The subscript indices.
 let indices: [Function.Parameter]
 ```
 
-## modifiers
+## genericRequirements
 
-The declaration modifiers.
+The generic parameter requirements for the declaration.
 
 ``` swift
-let modifiers: [Modifier]
+let genericRequirements: [GenericRequirement]
+```
+
+For example,
+the following subscript declaration
+has a single requirement
+that its generic parameter identified as `"T"`
+conforms to the type identified as `"Hahable"`:
+
+``` swift
+subscript<T>(value: T) where T: Hashable {}
 ```

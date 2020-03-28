@@ -37,10 +37,12 @@ public init(_ node: AttributeSyntax)
 var description: String
 ```
 
-## description
+## name
+
+The argument name, if any.
 
 ``` swift
-var description: String
+let name: String?
 ```
 
 ## value
@@ -51,18 +53,8 @@ The argument value.
 let value: String
 ```
 
-## name
-
-The argument name, if any.
+## description
 
 ``` swift
-let name: String?
-```
-
-## Methods
-
-## arguments(from:)
-
-``` swift
-static func arguments(from node: SwiftSyntax.Syntax?) -> [Argument]
+var description: String
 ```

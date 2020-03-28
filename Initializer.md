@@ -22,22 +22,6 @@ public init(_ node: InitializerDeclSyntax)
 
 ## Properties
 
-## keyword
-
-The declaration keyword (`"associatedtype"`).
-
-``` swift
-let keyword: String
-```
-
-## parameters
-
-The initializer inputs.
-
-``` swift
-let parameters: [Function.Parameter]
-```
-
 ## genericRequirements
 
 The generic parameter requirements for the declaration.
@@ -56,12 +40,12 @@ conforms to the type identified as `"Hahable"`:
 init<T>(value: T) where T: Hashable {}
 ```
 
-## modifiers
+## throwsOrRethrowsKeyword
 
-The declaration modifiers.
+The `throws` or `rethrows` keyword, if any.
 
 ``` swift
-let modifiers: [Modifier]
+let throwsOrRethrowsKeyword: String?
 ```
 
 ## attributes
@@ -72,10 +56,28 @@ The declaration attributes.
 let attributes: [Attribute]
 ```
 
-## description
+## modifiers
+
+The declaration modifiers.
 
 ``` swift
-var description: String
+let modifiers: [Modifier]
+```
+
+## keyword
+
+The declaration keyword (`"associatedtype"`).
+
+``` swift
+let keyword: String
+```
+
+## parameters
+
+The initializer inputs.
+
+``` swift
+let parameters: [Function.Parameter]
 ```
 
 ## genericParameters
@@ -95,24 +97,16 @@ whose `name` is `"T"` and `type` is `"Equatable"`:
 init<T: Equatable>(value: T) {}
 ```
 
+## description
+
+``` swift
+var description: String
+```
+
 ## optional
 
 Whether the initializer is optional.
 
 ``` swift
 let optional: Bool
-```
-
-## context
-
-``` swift
-let context: String?
-```
-
-## throwsOrRethrowsKeyword
-
-The `throws` or `rethrows` keyword, if any.
-
-``` swift
-let throwsOrRethrowsKeyword: String?
 ```

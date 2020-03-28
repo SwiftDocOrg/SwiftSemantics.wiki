@@ -16,12 +16,6 @@ public struct Enumeration: Declaration, Hashable, Codable
 
 ## Initializers
 
-## init?(element:)
-
-``` swift
-private init?(element node: EnumCaseElementSyntax)
-```
-
 ## init(\_:)
 
 Creates an instance initialized with the given syntax node.
@@ -30,15 +24,23 @@ Creates an instance initialized with the given syntax node.
 public init(_ node: EnumDeclSyntax)
 ```
 
-## init(\_:)
+## init?(\_:)
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-@available(swift, introduced: 0.0.1, deprecated: 0.0.1, message: "Use Enumeration.Case.cases(from:) instead") public init(_ node: EnumCaseDeclSyntax)
+public init?(_ node: EnumCaseElementSyntax)
 ```
 
 ## Properties
+
+## name
+
+The name of the enumeration.
+
+``` swift
+let name: String
+```
 
 ## keyword
 
@@ -48,23 +50,36 @@ The enumeration declaration keyword (`enum`).
 let keyword: String
 ```
 
-## context
+## modifiers
 
-A dot-delimited (`.`) path used to qualify the enumeration name
-within the module scope of the declaration,
-or `nil` if the enumeration isn't nested
-(that is, declared at the top-level scope of a module).
+The enumeration declaration modifiers.
 
 ``` swift
-let context: String?
+let modifiers: [Modifier]
+```
+
+## genericRequirements
+
+The generic parameter requirements for the declaration.
+
+``` swift
+let genericRequirements: [GenericRequirement]
 ```
 
 For example,
-given the following declaration of an enumeration `C`,
-the `context` is `"A.B"`:
+the following declaration of enumeration `E`
+has a single requirement
+that its generic parameter identified as `"T"`
+conforms to the type identified as `"Hahable"`:
 
 ``` swift
-enum A { enum B { enum C {} }
+enum E<T> where T: Hashable {}
+```
+
+## description
+
+``` swift
+var description: String
 ```
 
 ## genericParameters
@@ -92,20 +107,6 @@ The enumeration declaration attributes.
 let attributes: [Attribute]
 ```
 
-## modifiers
-
-The enumeration declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## description
-
-``` swift
-var description: String
-```
-
 ## inheritance
 
 A list of inherited type names.
@@ -125,32 +126,6 @@ the `inheritance` of enumeration `E` is `["Int", "P"]`:
 ``` swift
 protocol P {}
 enum E: Int, P {}
-```
-
-## name
-
-The name of the enumeration.
-
-``` swift
-let name: String
-```
-
-## genericRequirements
-
-The generic parameter requirements for the declaration.
-
-``` swift
-let genericRequirements: [GenericRequirement]
-```
-
-For example,
-the following declaration of enumeration `E`
-has a single requirement
-that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
-
-``` swift
-enum E<T> where T: Hashable {}
 ```
 
 ## description

@@ -22,6 +22,32 @@ public init(_ node: StructDeclSyntax)
 
 ## Properties
 
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
+
+## inheritance
+
+A list of adopted protocols.
+
+``` swift
+let inheritance: [String]
+```
+
+For example,
+given the following declarations,
+the `inheritance` of structure `S` is `["P", "Q"]`:
+
+``` swift
+protocol P {}
+protocol Q {}
+struct S {}
+```
+
 ## genericRequirements
 
 The generic parameter requirements for the declaration.
@@ -40,12 +66,12 @@ conforms to the type identified as `"Hahable"`:
 struct S<T> where T: Hashable {}
 ```
 
-## attributes
+## modifiers
 
-The declaration attributes.
+The declaration modifiers.
 
 ``` swift
-let attributes: [Attribute]
+let modifiers: [Modifier]
 ```
 
 ## genericParameters
@@ -79,42 +105,10 @@ The declaration keyword (`"struct"`).
 let keyword: String
 ```
 
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## inheritance
-
-A list of adopted protocols.
-
-``` swift
-let inheritance: [String]
-```
-
-For example,
-given the following declarations,
-the `inheritance` of structure `S` is `["P", "Q"]`:
-
-``` swift
-protocol P {}
-protocol Q {}
-struct S {}
-```
-
 ## name
 
 The structure name.
 
 ``` swift
 let name: String
-```
-
-## context
-
-``` swift
-let context: String?
 ```

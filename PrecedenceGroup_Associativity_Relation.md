@@ -25,31 +25,15 @@ rather than `9` (`(1 + 2) * 3`).
 
 `Hashable`
 
-## Nested Types
-
-[`PrecedenceGroup.Associativity.Relation.PrecedenceGroup.Relation.PrecedenceGroup.Relation.CodingKeys`](PrecedenceGroup_Associativity_Relation_PrecedenceGroup_Relation_PrecedenceGroup_Relation_CodingKeys)
-
-## Enumeration Cases
-
-## lowerThan
-
-The precedence group has *lower* precedence than
-the associated group names.
-
-``` swift
-case lowerThan(: [String])
-```
-
-## higherThan
-
-The precedence group has *higher* precedence than
-the associated group names.
-
-``` swift
-case higherThan(: [String])
-```
-
 ## Properties
+
+## attributes
+
+The declaration attributes.
+
+``` swift
+let attributes: [Attribute]
+```
 
 ## relations
 
@@ -59,27 +43,12 @@ The relation of operators to operators in other precedence groups.
 let relations: [Relation]
 ```
 
-## assignment
+## keyword
 
-Whether operators in the precedence group are folded into optional chains.
-
-``` swift
-let assignment: Bool?
-```
-
-For example,
-if `assignment` is `true`,
-the expression `entry?.count += 1`
-has the effect of `entry?(.count += 1)`;
-otherwise, the same expression is interpreted as `(entry?.count) += 1`
-and fails to type-check.
-
-## attributes
-
-The declaration attributes.
+The declaration keyword (`"precedencegroup"`)
 
 ``` swift
-let attributes: [Attribute]
+let keyword: String
 ```
 
 ## modifiers
@@ -98,20 +67,27 @@ The precedence group name.
 let name: String
 ```
 
+## assignment
+
+Whether operators in the precedence group are folded into optional chains.
+
+``` swift
+let assignment: Bool?
+```
+
+For example,
+if `assignment` is `true`,
+the expression `entry?.count += 1`
+has the effect of `entry?(.count += 1)`;
+otherwise, the same expression is interpreted as `(entry?.count) += 1`
+and fails to type-check.
+
 ## associativity
 
 The associativity of operators in the precedence group.
 
 ``` swift
 let associativity: Associativity?
-```
-
-## keyword
-
-The declaration keyword (`"precedencegroup"`)
-
-``` swift
-let keyword: String
 ```
 
 ## Methods

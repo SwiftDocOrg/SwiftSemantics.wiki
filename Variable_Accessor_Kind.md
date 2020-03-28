@@ -10,60 +10,30 @@ public enum Kind
 
 `Codable`, `Hashable`, `String`
 
-## Enumeration Cases
-
-## get
-
-A getter that returns a value.
-
-``` swift
-case get
-```
-
-## set
-
-A setter that sets a value.
-
-``` swift
-case set
-```
-
 ## Initializers
 
-## init?(accessor:)
+## init?(\_:)
 
 ``` swift
-private init?(accessor node: AccessorDeclSyntax)
+public init?(_ node: AccessorDeclSyntax)
 ```
 
-## init(\_:)
+## init?(\_:)
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-@available(swift, introduced: 0.0.1, deprecated: 0.0.1, message: "Use Variable.variables(from:) instead") public init(_ node: VariableDeclSyntax)
-```
-
-## init(\_:)
-
-Creates an instance initialized with the given syntax node.
-
-``` swift
-@available(swift, introduced: 0.0.1, deprecated: 0.0.1, message: "Use Variable.Accessor.accessors(from:) instead") public init(_ node: AccessorDeclSyntax)
-```
-
-## init?(binding:)
-
-``` swift
-private init?(binding node: PatternBindingSyntax)
+public init?(_ node: PatternBindingSyntax)
 ```
 
 ## Properties
 
-## description
+## kind
+
+The kind of accessor.
 
 ``` swift
-var description: String
+let kind: Kind?
 ```
 
 ## attributes
@@ -74,14 +44,6 @@ The accessor attributes.
 let attributes: [Attribute]
 ```
 
-## kind
-
-The kind of accessor.
-
-``` swift
-let kind: Kind?
-```
-
 ## modifier
 
 The accessor modifiers.
@@ -90,16 +52,26 @@ The accessor modifiers.
 let modifier: Modifier?
 ```
 
+## description
+
+``` swift
+var description: String
+```
+
 ## Methods
+
+## variables(from:)
+
+Creates and returns variables from a variable declaration,
+which may contain one or more pattern bindings,
+such as `let x: Int = 1, y: Int = 2`.
+
+``` swift
+public static func variables(from node: VariableDeclSyntax) -> [Variable]
+```
 
 ## accessors(from:)
 
 ``` swift
 public static func accessors(from node: AccessorBlockSyntax?) -> [Variable.Accessor]
-```
-
-## variables(from:)
-
-``` swift
-public static func variables(from node: VariableDeclSyntax) -> [Variable]
 ```

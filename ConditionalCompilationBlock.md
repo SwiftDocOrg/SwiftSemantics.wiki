@@ -62,31 +62,6 @@ enum B {}
 The first branch has the keyword `#if` and condition `"true"`.
 The second branch has the keyword `#else` and no condition.
 
-## context
-
-A dot-delimited (`.`) path describing the enclosing scope
-of the conditional compilation block declaration,
-or `nil` if the conditional compilation block isn't nested
-(that is, declared at the top-level scope of a module).
-
-``` swift
-let context: String?
-```
-
-For example,
-the following conditional compilation block declaration
-has the context `"A.B"`:
-
-``` swift
-enum A {
-   enum B {
-       #if true
-           enum C {}
-       #endif
-   }
-}
-```
-
 ## Methods
 
 ## encode(to:)

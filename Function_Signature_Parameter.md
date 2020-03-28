@@ -20,7 +20,7 @@ initializer parameters and associated values for enumeration cases.
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: FunctionDeclSyntax)
+public init(_ node: FunctionParameterSyntax)
 ```
 
 ## init(\_:)
@@ -28,7 +28,7 @@ public init(_ node: FunctionDeclSyntax)
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: FunctionParameterSyntax)
+public init(_ node: FunctionDeclSyntax)
 ```
 
 ## init(\_:)
@@ -40,18 +40,6 @@ public init(_ node: FunctionSignatureSyntax)
 ```
 
 ## Properties
-
-## description
-
-``` swift
-var description: String
-```
-
-## description
-
-``` swift
-var description: String
-```
 
 ## description
 
@@ -73,6 +61,28 @@ the second parameter is variadic:
 
 ``` swift
 func greet(_ person: Person, with phrases: String...)
+```
+
+## defaultArgument
+
+The default argument of the parameter.
+
+``` swift
+let defaultArgument: String?
+```
+
+For example,
+given the following function declaration,
+the second parameter has a default argument equal to `"1"`.
+
+``` swift
+func increment(_ number: Int, by amount: Int = 1)
+```
+
+## description
+
+``` swift
+var description: String
 ```
 
 ## attributes
@@ -117,22 +127,6 @@ and the second parameter has a `firstName` equal to `"by"`:
 func increment(_ number: Int, by amount: Int = 1)
 ```
 
-## defaultArgument
-
-The default argument of the parameter.
-
-``` swift
-let defaultArgument: String?
-```
-
-For example,
-given the following function declaration,
-the second parameter has a default argument equal to `"1"`.
-
-``` swift
-func increment(_ number: Int, by amount: Int = 1)
-```
-
 ## secondName
 
 The second, internal name of the parameter.
@@ -148,4 +142,10 @@ and the second parameter has a `secondName` equal to `"amount"`:
 
 ``` swift
 func increment(_ number: Int, by amount: Int = 1)
+```
+
+## description
+
+``` swift
+var description: String
 ```

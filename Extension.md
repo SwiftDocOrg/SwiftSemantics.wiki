@@ -22,14 +22,6 @@ public init(_ node: ExtensionDeclSyntax)
 
 ## Properties
 
-## keyword
-
-The declaration keyword (`"extension"`).
-
-``` swift
-let keyword: String
-```
-
 ## attributes
 
 The declaration attributes.
@@ -38,12 +30,45 @@ The declaration attributes.
 let attributes: [Attribute]
 ```
 
+## description
+
+``` swift
+var description: String
+```
+
 ## modifiers
 
 The declaration modifiers.
 
 ``` swift
 let modifiers: [Modifier]
+```
+
+## inheritance
+
+A list of protocol names inherited by the extended type.
+
+``` swift
+let inheritance: [String]
+```
+
+For example,
+the following extension on structure `S`
+has an `inheritance` of `["P", "Q"]`:
+
+``` swift
+struct S {}
+protocol P {}
+protocol Q {}
+extension S: P, Q {}
+```
+
+## keyword
+
+The declaration keyword (`"extension"`).
+
+``` swift
+let keyword: String
 ```
 
 ## genericRequirements
@@ -65,35 +90,10 @@ struct S<T> {}
 extension S where T: Hashable {}
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
 ## extendedType
 
 The name of the type extended by the extension.
 
 ``` swift
 let extendedType: String
-```
-
-## inheritance
-
-A list of protocol names inherited by the extended type.
-
-``` swift
-let inheritance: [String]
-```
-
-For example,
-the following extension on structure `S`
-has an `inheritance` of `["P", "Q"]`:
-
-``` swift
-struct S {}
-protocol P {}
-protocol Q {}
-extension S: P, Q {}
 ```

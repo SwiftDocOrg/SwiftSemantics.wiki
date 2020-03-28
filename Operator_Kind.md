@@ -10,39 +10,7 @@ public enum Kind
 
 `Codable`, `Hashable`, `String`
 
-## Enumeration Cases
-
-## postfix
-
-A unary operator that comes after its operand.
-
-``` swift
-case postfix
-```
-
-## prefix
-
-A unary operator that comes before its operand.
-
-``` swift
-case prefix
-```
-
-## infix
-
-An binary operator that comes between its operands.
-
-``` swift
-case infix
-```
-
 ## Initializers
-
-## init?(\_:)
-
-``` swift
-init?(_ modifiers: [Modifier])
-```
 
 ## init(\_:)
 
@@ -62,34 +30,12 @@ The operator name.
 let name: String
 ```
 
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## context
-
-``` swift
-let context: String?
-```
-
 ## attributes
 
 The declaration attributes.
 
 ``` swift
 let attributes: [Attribute]
-```
-
-## keyword
-
-The declaration keyword (`"operator"`).
-
-``` swift
-let keyword: String
 ```
 
 ## kind
@@ -100,10 +46,18 @@ The kind of operator (prefix, infix, or postfix).
 var kind: Kind
 ```
 
-## Methods
+## keyword
 
-## isValidIdentifier(\_:)
+The declaration keyword (`"operator"`).
 
 ``` swift
-static func isValidIdentifier(_ string: String) -> Bool
+let keyword: String
+```
+
+## modifiers
+
+The declaration modifiers.
+
+``` swift
+let modifiers: [Modifier]
 ```

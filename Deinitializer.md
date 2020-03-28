@@ -22,18 +22,12 @@ public init(_ node: DeinitializerDeclSyntax)
 
 ## Properties
 
-## context
+## attributes
+
+The declaration attributes.
 
 ``` swift
-let context: String?
-```
-
-## keyword
-
-The declaration keyword (`"deinit"`).
-
-``` swift
-let keyword: String
+let attributes: [Attribute]
 ```
 
 ## modifiers
@@ -44,10 +38,10 @@ The declaration modifiers.
 let modifiers: [Modifier]
 ```
 
-## attributes
+## keyword
 
-The declaration attributes.
+The declaration keyword (`"deinit"`).
 
 ``` swift
-let attributes: [Attribute]
+let keyword: String
 ```
