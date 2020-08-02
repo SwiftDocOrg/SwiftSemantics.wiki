@@ -3,53 +3,35 @@
 A conditional compilation block declaration.
 
 ``` swift
-public struct ConditionalCompilationBlock: Declaration, Hashable, Codable
+public struct ConditionalCompilationBlock:​ Declaration, Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Declaration`](Declaration)
-
-## Nested Types
-
-[`ConditionalCompilationBlock.Branch`](ConditionalCompilationBlock_Branch)
+`Codable`, [`Declaration`](./Declaration), [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(from:)
-
-``` swift
-public init(from decoder: Decoder) throws
-```
-
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: IfConfigDeclSyntax)
-```
-
-## init(\_:)
-
-Creates an instance initialized with the given syntax node.
-
-``` swift
-public init(_ node: IfConfigClauseSyntax)
+public init(_ node:​ IfConfigDeclSyntax)
 ```
 
 ## Properties
 
-## branches
+### `branches`
 
 The conditional compilation block branches.
 
 ``` swift
-let branches: [Branch]
+let branches:​ [Branch]
 ```
 
 For example,
-the following compilation block declaration has two branches:
+the following compilation block declaration has two branches:​
 
 ``` swift
 #if true
@@ -61,11 +43,3 @@ enum B {}
 
 The first branch has the keyword `#if` and condition `"true"`.
 The second branch has the keyword `#else` and no condition.
-
-## Methods
-
-## encode(to:)
-
-``` swift
-public func encode(to encoder: Encoder) throws
-```

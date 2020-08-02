@@ -10,54 +10,28 @@ public enum Kind
 
 `Codable`, `Hashable`, `String`
 
-## Initializers
+## Enumeration Cases
 
-## init(\_:)
+### `prefix`
 
-Creates an instance initialized with the given syntax node.
+A unary operator that comes before its operand.
 
 ``` swift
-public init(_ node: OperatorDeclSyntax)
+case prefix
 ```
 
-## Properties
+### `infix`
 
-## name
-
-The operator name.
+An binary operator that comes between its operands.
 
 ``` swift
-let name: String
+case infix
 ```
 
-## attributes
+### `postfix`
 
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
-```
-
-## kind
-
-The kind of operator (prefix, infix, or postfix).
+A unary operator that comes after its operand.
 
 ``` swift
-var kind: Kind
-```
-
-## keyword
-
-The declaration keyword (`"operator"`).
-
-``` swift
-let keyword: String
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
+case postfix
 ```

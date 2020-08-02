@@ -3,44 +3,68 @@
 A structure declaration.
 
 ``` swift
-public struct Structure: Declaration, Hashable, Codable
+public struct Structure:​ Declaration, Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Declaration`](Declaration)
+`Codable`, `CustomStringConvertible`, [`Declaration`](./Declaration), [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: StructDeclSyntax)
+public init(_ node:​ StructDeclSyntax)
 ```
 
 ## Properties
 
-## attributes
+### `attributes`
 
 The declaration attributes.
 
 ``` swift
-let attributes: [Attribute]
+let attributes:​ [Attribute]
 ```
 
-## inheritance
+### `modifiers`
+
+The declaration modifiers.
+
+``` swift
+let modifiers:​ [Modifier]
+```
+
+### `keyword`
+
+The declaration keyword (`"struct"`).
+
+``` swift
+let keyword:​ String
+```
+
+### `name`
+
+The structure name.
+
+``` swift
+let name:​ String
+```
+
+### `inheritance`
 
 A list of adopted protocols.
 
 ``` swift
-let inheritance: [String]
+let inheritance:​ [String]
 ```
 
 For example,
 given the following declarations,
-the `inheritance` of structure `S` is `["P", "Q"]`:
+the `inheritance` of structure `S` is `["P", "Q"]`:​
 
 ``` swift
 protocol P {}
@@ -48,67 +72,43 @@ protocol Q {}
 struct S {}
 ```
 
-## genericRequirements
+### `genericParameters`
+
+The generic parameters for the declaration.
+
+``` swift
+let genericParameters:​ [GenericParameter]
+```
+
+For example,
+the following declaration of structure `S`
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Equatable"`:​
+
+``` swift
+struct S<T:​ Equatable> {}
+```
+
+### `genericRequirements`
 
 The generic parameter requirements for the declaration.
 
 ``` swift
-let genericRequirements: [GenericRequirement]
+let genericRequirements:​ [GenericRequirement]
 ```
 
 For example,
 the following declaration of structure `S`
 has a single requirement
 that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
+conforms to the type identified as `"Hahable"`:​
 
 ``` swift
-struct S<T> where T: Hashable {}
+struct S<T> where T:​ Hashable {}
 ```
 
-## modifiers
-
-The declaration modifiers.
+### `description`
 
 ``` swift
-let modifiers: [Modifier]
-```
-
-## genericParameters
-
-The generic parameters for the declaration.
-
-``` swift
-let genericParameters: [GenericParameter]
-```
-
-For example,
-the following declaration of structure `S`
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Equatable"`:
-
-``` swift
-struct S<T: Equatable> {}
-```
-
-## description
-
-``` swift
-var description: String
-```
-
-## keyword
-
-The declaration keyword (`"struct"`).
-
-``` swift
-let keyword: String
-```
-
-## name
-
-The structure name.
-
-``` swift
-let name: String
+var description:​ String
 ```

@@ -3,45 +3,45 @@
 A class deinitializer declaration.
 
 ``` swift
-public struct Deinitializer: Declaration, Hashable, Codable
+public struct Deinitializer:​ Declaration, Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Declaration`](Declaration)
+`Codable`, [`Declaration`](./Declaration), [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: DeinitializerDeclSyntax)
+public init(_ node:​ DeinitializerDeclSyntax)
 ```
 
 ## Properties
 
-## attributes
+### `attributes`
 
 The declaration attributes.
 
 ``` swift
-let attributes: [Attribute]
+let attributes:​ [Attribute]
 ```
 
-## modifiers
+### `modifiers`
 
 The declaration modifiers.
 
 ``` swift
-let modifiers: [Modifier]
+let modifiers:​ [Modifier]
 ```
 
-## keyword
+### `keyword`
 
 The declaration keyword (`"deinit"`).
 
 ``` swift
-let keyword: String
+let keyword:​ String
 ```

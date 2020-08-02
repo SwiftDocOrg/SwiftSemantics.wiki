@@ -3,96 +3,63 @@
 A class declaration.
 
 ``` swift
-public struct Class: Declaration, Hashable, Codable
+public struct Class:​ Declaration, Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Declaration`](Declaration)
+`Codable`, `CustomStringConvertible`, [`Declaration`](./Declaration), [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: ClassDeclSyntax)
+public init(_ node:​ ClassDeclSyntax)
 ```
 
 ## Properties
 
-## genericParameters
-
-The generic parameters for the declaration.
-
-``` swift
-let genericParameters: [GenericParameter]
-```
-
-For example,
-the following declaration of class `C`
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Equatable"`:
-
-``` swift
-class C<T: Equatable> {}
-```
-
-## name
-
-The class name.
-
-``` swift
-let name: String
-```
-
-## keyword
-
-The declaration keyword (`"class"`).
-
-``` swift
-let keyword: String
-```
-
-## attributes
+### `attributes`
 
 The declaration attributes.
 
 ``` swift
-let attributes: [Attribute]
+let attributes:​ [Attribute]
 ```
 
-## description
+### `modifiers`
+
+The declaration modifiers.
 
 ``` swift
-var description: String
+let modifiers:​ [Modifier]
 ```
 
-## genericRequirements
+### `keyword`
 
-The generic parameter requirements for the declaration.
+The declaration keyword (`"class"`).
 
 ``` swift
-let genericRequirements: [GenericRequirement]
+let keyword:​ String
 ```
 
-For example,
-the following declaration of class `C`
-has a single requirement
-that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
+### `name`
+
+The class name.
 
 ``` swift
-class C<T> where T: Hashable {}
+let name:​ String
 ```
 
-## inheritance
+### `inheritance`
 
 A list of inherited type names.
 
 ``` swift
-let inheritance: [String]
+let inheritance:​ [String]
 ```
 
 If the class is a subclass,
@@ -101,19 +68,52 @@ Any other elements are names of protocols.
 
 For example,
 given the following declarations,
-the `inheritance` of class `C` is `["B", "P"]`:
+the `inheritance` of class `C` is `["B", "P"]`:​
 
 ``` swift
 protocol P {}
 class A {}
-class B: A {}
-class C: B, P {}
+class B:​ A {}
+class C:​ B, P {}
 ```
 
-## modifiers
+### `genericParameters`
 
-The declaration modifiers.
+The generic parameters for the declaration.
 
 ``` swift
-let modifiers: [Modifier]
+let genericParameters:​ [GenericParameter]
+```
+
+For example,
+the following declaration of class `C`
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Equatable"`:​
+
+``` swift
+class C<T:​ Equatable> {}
+```
+
+### `genericRequirements`
+
+The generic parameter requirements for the declaration.
+
+``` swift
+let genericRequirements:​ [GenericRequirement]
+```
+
+For example,
+the following declaration of class `C`
+has a single requirement
+that its generic parameter identified as `"T"`
+conforms to the type identified as `"Hahable"`:​
+
+``` swift
+class C<T> where T:​ Hashable {}
+```
+
+### `description`
+
+``` swift
+var description:​ String
 ```

@@ -8,7 +8,7 @@ are grouped in the absence of parentheses.
 public enum Associativity
 ```
 
-Consider the expression `a ~ b ~ c`:
+Consider the expression `a ~ b ~ c`:​
 If the `~` operator is *left-associative*,
 then the expression is interpreted as `(a ~ b) ~ c`.
 If the `~` operator is *right-associative*,
@@ -23,6 +23,30 @@ rather than `0` (`5 - (7 - 2)`).
 
 `Codable`, `Hashable`, `String`
 
-## Nested Types
+## Initializers
 
-[`PrecedenceGroup.Associativity.Relation`](PrecedenceGroup_Associativity_Relation)
+### `init?(_:​)`
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init?(_ node:​ PrecedenceGroupAssociativitySyntax)
+```
+
+## Enumeration Cases
+
+### `left`
+
+Left-associative (operations are grouped from the left).
+
+``` swift
+case left
+```
+
+### `right`
+
+Right-associative (operations are grouped from the right).
+
+``` swift
+case right
+```

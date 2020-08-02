@@ -3,7 +3,7 @@
 A declaration modifier.
 
 ``` swift
-public struct Modifier: Hashable, Codable
+public struct Modifier:​ Hashable, Codable
 ```
 
 A declaration may have one or more modifiers to
@@ -15,46 +15,52 @@ within enclosing parentheses (`()`)
 following its name.
 
 For example,
-the following property declaration has two modifiers:
+the following property declaration has two modifiers:​
 
 ``` swift
-public private(set) var title: String
+public private(set) var title:​ String
 ```
+
+  - The first modifier has a `name` equal to `"public"`,
+    and a nil `detail`
+
+  - The second modifier has a `name` equal to `"private"`
+    and a `detail` equal to `"set"`
 
 ## Inheritance
 
-`Codable`, `Hashable`
+`Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: DeclModifierSyntax)
+public init(_ node:​ DeclModifierSyntax)
 ```
 
 ## Properties
 
-## description
-
-``` swift
-var description: String
-```
-
-## name
+### `name`
 
 The declaration modifier name.
 
 ``` swift
-let name: String
+let name:​ String
 ```
 
-## detail
+### `detail`
 
 The modifier detail, if any.
 
 ``` swift
-let detail: String?
+let detail:​ String?
+```
+
+### `description`
+
+``` swift
+var description:​ String
 ```

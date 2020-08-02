@@ -3,58 +3,48 @@
 An attribute argument.
 
 ``` swift
-public struct Argument: Hashable, Codable
+public struct Argument:​ Hashable, Codable
 ```
 
 Certain attributes take one or more arguments,
 each of which have a value and optional name.
 For example,
-the following attribute declaration has three arguments:
+the following attribute declaration has three arguments:​
 
 ``` swift
-@available(*, unavailable, message: "🚫")
+@available(*, unavailable, message:​ "🚫")
 ```
+
+  - The first argument is unnamed and has the value `"*"`
+
+  - The second argument is unnamed and has the value `"unavailable"`
+
+  - The third argument has the name "`renamed`" and the value `"🚫"`
 
 ## Inheritance
 
-`Codable`, `Hashable`
-
-## Initializers
-
-## init(\_:)
-
-Creates an instance initialized with the given syntax node.
-
-``` swift
-public init(_ node: AttributeSyntax)
-```
+`Codable`, `CustomStringConvertible`, `Hashable`
 
 ## Properties
 
-## description
-
-``` swift
-var description: String
-```
-
-## name
+### `name`
 
 The argument name, if any.
 
 ``` swift
-let name: String?
+let name:​ String?
 ```
 
-## value
+### `value`
 
 The argument value.
 
 ``` swift
-let value: String
+let value:​ String
 ```
 
-## description
+### `description`
 
 ``` swift
-var description: String
+var description:​ String
 ```

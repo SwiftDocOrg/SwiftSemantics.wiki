@@ -8,48 +8,66 @@ public enum Branch
 
 ## Inheritance
 
-`Hashable`
+`Codable`, [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: IfConfigDeclSyntax)
+public init(_ node:​ IfConfigClauseSyntax)
 ```
 
-## init(\_:)
-
-Creates an instance initialized with the given syntax node.
+### `init(from:​)`
 
 ``` swift
-public init(_ node: IfConfigClauseSyntax)
+public init(from decoder:​ Decoder) throws
 ```
 
-## init(from:)
+## Enumeration Cases
+
+### `` `if` ``
+
+An `#if` branch.
 
 ``` swift
-public init(from decoder: Decoder) throws
+case `if`(:​ String)
+```
+
+### `` `elseif` ``
+
+An `#elseif` branch.
+
+``` swift
+case `elseif`(:​ String)
+```
+
+### `` `else` ``
+
+An `#else` branch.
+
+``` swift
+case `else`
 ```
 
 ## Properties
 
-## keyword
+### `keyword`
 
 The branch keyword, either `"#if"`, `"#elseif"`, or `"#else"`.
 
 ``` swift
-var keyword: String
+var keyword:​ String
 ```
 
-## condition
+### `condition`
 
 The branch condition, if any.
 
 ``` swift
-var condition: String?
+var condition:​ String?
 ```
 
 This value is present when `keyword` is equal to `"#if"` or `#elseif`
@@ -57,8 +75,8 @@ and `nil` when `keyword` is  equal to `"#else"`.
 
 ## Methods
 
-## encode(to:)
+### `encode(to:​)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder:​ Encoder) throws
 ```

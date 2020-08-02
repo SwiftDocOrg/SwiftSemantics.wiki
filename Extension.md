@@ -3,97 +3,97 @@
 An extension declaration.
 
 ``` swift
-public struct Extension: Declaration, Hashable, Codable
+public struct Extension:​ Declaration, Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Declaration`](Declaration)
+`Codable`, `CustomStringConvertible`, [`Declaration`](./Declaration), [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: ExtensionDeclSyntax)
+public init(_ node:​ ExtensionDeclSyntax)
 ```
 
 ## Properties
 
-## attributes
+### `attributes`
 
 The declaration attributes.
 
 ``` swift
-let attributes: [Attribute]
+let attributes:​ [Attribute]
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
-## modifiers
+### `modifiers`
 
 The declaration modifiers.
 
 ``` swift
-let modifiers: [Modifier]
+let modifiers:​ [Modifier]
 ```
 
-## inheritance
+### `keyword`
+
+The declaration keyword (`"extension"`).
+
+``` swift
+let keyword:​ String
+```
+
+### `extendedType`
+
+The name of the type extended by the extension.
+
+``` swift
+let extendedType:​ String
+```
+
+### `inheritance`
 
 A list of protocol names inherited by the extended type.
 
 ``` swift
-let inheritance: [String]
+let inheritance:​ [String]
 ```
 
 For example,
 the following extension on structure `S`
-has an `inheritance` of `["P", "Q"]`:
+has an `inheritance` of `["P", "Q"]`:​
 
 ``` swift
 struct S {}
 protocol P {}
 protocol Q {}
-extension S: P, Q {}
+extension S:​ P, Q {}
 ```
 
-## keyword
-
-The declaration keyword (`"extension"`).
-
-``` swift
-let keyword: String
-```
-
-## genericRequirements
+### `genericRequirements`
 
 The generic parameter requirements for the declaration.
 
 ``` swift
-let genericRequirements: [GenericRequirement]
+let genericRequirements:​ [GenericRequirement]
 ```
 
 For example,
 the following conditional extension on structure S
 has a single requirement
 that its generic parameter identified as `"T"`
-conforms to the type identified as `"Hahable"`:
+conforms to the type identified as `"Hahable"`:​
 
 ``` swift
 struct S<T> {}
-extension S where T: Hashable {}
+extension S where T:​ Hashable {}
 ```
 
-## extendedType
-
-The name of the type extended by the extension.
+### `description`
 
 ``` swift
-let extendedType: String
+var description:​ String
 ```

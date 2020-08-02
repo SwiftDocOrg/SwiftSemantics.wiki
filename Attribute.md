@@ -3,7 +3,7 @@
 A declaration attribute.
 
 ``` swift
-public struct Attribute: Hashable, Codable
+public struct Attribute:​ Hashable, Codable
 ```
 
 Attributes provide additional information about a declaration.
@@ -13,57 +13,47 @@ a function may be called without using the result.
 
 ## Inheritance
 
-`Codable`, `Hashable`
-
-## Nested Types
-
-[`Attribute.Argument`](Attribute_Argument)
+`Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: AttributeSyntax)
+public init(_ node:​ AttributeSyntax)
 ```
 
 ## Properties
 
-## name
+### `name`
 
 The attribute name.
 
 ``` swift
-let name: String
+let name:​ String
 ```
 
 An attribute's name is everything after the at-sign (`@`)
 and before the argument clause.
 For example,
-the name of the attribute in the following declaration is `"available"`:
+the name of the attribute in the following declaration is `"available"`:​
 
 ``` swift
 @available(macOS 10.15, iOS 13, *)
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
-## description
-
-``` swift
-var description: String
-```
-
-## arguments
+### `arguments`
 
 The attribute's arguments, if any.
 
 ``` swift
-let arguments: [Argument]
+let arguments:​ [Argument]
+```
+
+### `description`
+
+``` swift
+var description:​ String
 ```

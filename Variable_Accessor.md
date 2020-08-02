@@ -3,13 +3,51 @@
 A computed variable or computed property accessor.
 
 ``` swift
-public struct Accessor: Hashable, Codable
+public struct Accessor:​ Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`
+`Codable`, [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
-## Nested Types
+## Initializers
 
-[`Variable.Accessor.Kind`](Variable_Accessor_Kind)
+### `init?(_:​)`
+
+``` swift
+public init?(_ node:​ AccessorDeclSyntax)
+```
+
+## Properties
+
+### `attributes`
+
+The accessor attributes.
+
+``` swift
+let attributes:​ [Attribute]
+```
+
+### `modifier`
+
+The accessor modifiers.
+
+``` swift
+let modifier:​ Modifier?
+```
+
+### `kind`
+
+The kind of accessor.
+
+``` swift
+let kind:​ Kind?
+```
+
+## Methods
+
+### `accessors(from:​)`
+
+``` swift
+public static func accessors(from node:​ AccessorBlockSyntax?) -> [Variable.Accessor]
+```

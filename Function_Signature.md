@@ -3,39 +3,51 @@
 A function signature.
 
 ``` swift
-public struct Signature: Hashable, Codable
+public struct Signature:​ Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`
+`Codable`, `CustomStringConvertible`, [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
-## Nested Types
+## Initializers
 
-[`Function.Signature.Parameter`](Function_Signature_Parameter)
+### `init(_:​)`
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init(_ node:​ FunctionSignatureSyntax)
+```
 
 ## Properties
 
-## throwsOrRethrowsKeyword
-
-The `throws` or `rethrows` keyword, if any.
-
-``` swift
-let throwsOrRethrowsKeyword: String?
-```
-
-## input
+### `input`
 
 The function inputs.
 
 ``` swift
-let input: [Parameter]
+let input:​ [Parameter]
 ```
 
-## output
+### `output`
 
 The function output, if any.
 
 ``` swift
-let output: String?
+let output:​ String?
+```
+
+### `throwsOrRethrowsKeyword`
+
+The `throws` or `rethrows` keyword, if any.
+
+``` swift
+let throwsOrRethrowsKeyword:​ String?
+```
+
+### `description`
+
+``` swift
+var description:​ String
 ```

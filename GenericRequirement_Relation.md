@@ -8,7 +8,7 @@ public enum Relation
 ```
 
 For example,
-the declaration `struct S<T: Equatable>`
+the declaration `struct S<T:​ Equatable>`
 has a single generic requirement
 that the type identified by `"T"`
 conforms to the type identified by `"Equatable"`.
@@ -17,53 +17,22 @@ conforms to the type identified by `"Equatable"`.
 
 `Codable`, `Hashable`, `String`
 
-## Properties
+## Enumeration Cases
 
-## leftTypeIdentifier
+### `sameType`
 
-The identifier for the left-hand side type.
-
-``` swift
-let leftTypeIdentifier: String
-```
-
-## relation
-
-The relation between the two identified types.
+The type identified on the left-hand side is equivalent to
+the type identified on the right-hand side of the generic requirement.
 
 ``` swift
-let relation: Relation
+case sameType
 ```
 
-## description
+### `conformance`
+
+The type identified on the left-hand side conforms to
+the type identified on the right-hand side of the generic requirement.
 
 ``` swift
-var description: String
+case conformance
 ```
-
-## rightTypeIdentifier
-
-The identifier for the right-hand side type.
-
-``` swift
-let rightTypeIdentifier: String
-```
-
-## Methods
-
-## genericRequirements(from:)
-
-Creates and returns generic requirements initialized from a
-generic requirement list syntax node.
-
-``` swift
-public static func genericRequirements(from node: GenericRequirementListSyntax?) -> [GenericRequirement]
-```
-
-### Parameters
-
-  - from: The generic requirement list syntax node, or `nil`.
-
-### Returns
-
-An array of generic requirements, or `nil` if the node is `nil`.

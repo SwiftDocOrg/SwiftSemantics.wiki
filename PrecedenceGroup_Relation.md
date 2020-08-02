@@ -23,70 +23,54 @@ rather than `9` (`(1 + 2) * 3`).
 
 ## Inheritance
 
-`Hashable`, `Codable`, `Comparable`
+`Codable`, `Comparable`, `Hashable`
 
-## Nested Types
+## Initializers
 
-  - PrecedenceGroup.Relation.CodingKeys
+### `init(from:​)`
+
+``` swift
+public init(from decoder:​ Decoder) throws
+```
+
+### `init?(_:​)`
+
+Creates an instance initialized with the given syntax node.
+
+``` swift
+public init?(_ node:​ PrecedenceGroupRelationSyntax)
+```
 
 ## Enumeration Cases
 
-## higherThan
+### `higherThan`
 
 The precedence group has *higher* precedence than
 the associated group names.
 
 ``` swift
-case higherThan(: [String])
+case higherThan(:​ [String])
 ```
 
-## lowerThan
+### `lowerThan`
 
 The precedence group has *lower* precedence than
 the associated group names.
 
 ``` swift
-case lowerThan(: [String])
-```
-
-## higherThan
-
-``` swift
-case higherThan
-```
-
-## lowerThan
-
-``` swift
-case lowerThan
-```
-
-## Initializers
-
-## init(from:)
-
-``` swift
-public init(from decoder: Decoder) throws
-```
-
-## init?(\_:)
-
-Creates an instance initialized with the given syntax node.
-
-``` swift
-public init?(_ node: PrecedenceGroupRelationSyntax)
+case lowerThan(:​ [String])
 ```
 
 ## Methods
 
-## \<(lhs:rhs:)
+### `<(lhs:​rhs:​)`
 
 ``` swift
-public static func <(lhs: PrecedenceGroup.Relation, rhs: PrecedenceGroup.Relation) -> Bool
+public static func <(lhs:​ PrecedenceGroup.Relation, rhs:​ PrecedenceGroup.Relation) -> Bool
 ```
 
-## encode(to:)
+### `encode(to:​)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder:​ Encoder) throws
 ```

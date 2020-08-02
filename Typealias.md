@@ -3,102 +3,102 @@
 A type alias declaration.
 
 ``` swift
-public struct Typealias: Declaration, Hashable, Codable
+public struct Typealias:​ Declaration, Hashable, Codable
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Declaration`](Declaration)
+`Codable`, `CustomStringConvertible`, [`Declaration`](./Declaration), [`ExpressibleBySyntax`](./ExpressibleBySyntax), `Hashable`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an instance initialized with the given syntax node.
 
 ``` swift
-public init(_ node: TypealiasDeclSyntax)
+public init(_ node:​ TypealiasDeclSyntax)
 ```
 
 ## Properties
 
-## description
+### `attributes`
+
+The declaration attributes.
 
 ``` swift
-var description: String
+let attributes:​ [Attribute]
 ```
 
-## keyword
+### `modifiers`
+
+The declaration modifiers.
+
+``` swift
+let modifiers:​ [Modifier]
+```
+
+### `keyword`
 
 The declaration keyword (`"typealias"`).
 
 ``` swift
-let keyword: String
+let keyword:​ String
 ```
 
-## initializedType
+### `name`
+
+The type alias name.
+
+``` swift
+let name:​ String
+```
+
+### `initializedType`
 
 The initialized type, if any.
 
 ``` swift
-let initializedType: String?
+let initializedType:​ String?
 ```
 
-## genericRequirements
+### `genericParameters`
+
+The generic parameters for the declaration.
+
+``` swift
+let genericParameters:​ [GenericParameter]
+```
+
+For example,
+the following typealias declaration
+has a single generic parameter
+whose `name` is `"T"` and `type` is `"Comparable"`:​
+
+``` swift
+typealias SortableArray<T:​ Comparable> = Array<T>
+```
+
+### `genericRequirements`
 
 The generic parameter requirements for the declaration.
 
 ``` swift
-let genericRequirements: [GenericRequirement]
+let genericRequirements:​ [GenericRequirement]
 ```
 
 For example,
 the following typealias declaration
 has a single requirement
 that its generic parameter identified as `"T"`
-conforms to the type identified as `"Numeric"`:
+conforms to the type identified as `"Numeric"`:​
 
 ``` swift
-typealias ArrayOfNumbers<T> = Array<T> where T: Numeric
+typealias ArrayOfNumbers<T> = Array<T> where T:​ Numeric
 ```
 
-## name
-
-The type alias name.
+### `description`
 
 ``` swift
-let name: String
-```
-
-## genericParameters
-
-The generic parameters for the declaration.
-
-``` swift
-let genericParameters: [GenericParameter]
-```
-
-For example,
-the following typealias declaration
-has a single generic parameter
-whose `name` is `"T"` and `type` is `"Comparable"`:
-
-``` swift
-typealias SortableArray<T: Comparable> = Array<T>
-```
-
-## modifiers
-
-The declaration modifiers.
-
-``` swift
-let modifiers: [Modifier]
-```
-
-## attributes
-
-The declaration attributes.
-
-``` swift
-let attributes: [Attribute]
+var description:​ String
 ```
